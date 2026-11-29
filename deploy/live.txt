@@ -479,6 +479,7 @@ LibreTV·全球体育,#genre#
 A Spor SD (1080p),https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 ACC Digital Network (1080p),https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 ACI Sport TV SD (1080p),https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+ACL Cornhole TV (1080p),https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 Al Iraqia Sport (720p),https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 Alfa Sport (1080p) [Not 24/7],https://dev.aftermind.xyz/edge-hls/unitrust/alfasports/index.m3u8?token=8TXWzhY3h6jrzqEqx
 American Ninja Warrior (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
@@ -517,7 +518,6 @@ Bicolor+ Premium [Geo-blocked],https://live-evg10.tv360.bitel.com.pe/bitel/bicol
 Billiard TV (1080p) [Geo-blocked],https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 Boks TV (720p),http://31.148.48.15/Boks_TV/index.m3u8
 Brondby TV,https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
-Canal do Inter (720p) [Not 24/7],https://video01.soultv.com.br/internacional/internacional/playlist.m3u8
 LibreTV·全球新闻,#genre#
 2GB (1080p),https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
 3AW (1080p),https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
