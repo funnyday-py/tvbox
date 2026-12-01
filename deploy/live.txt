@@ -502,6 +502,7 @@ Azteca Deportes Network (720p),http://38.194.226.190:8000/play/a02r/index.m3u8
 Bahrain Sports 1 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 Bahrain Sports 2 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 Band Sports (1080p),https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
+beIN Sports 1 France (720p),http://92.118.39.47:8081/bein1fr/index.m3u8
 beIN Sports 1 Turk (1080p),https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
 beIN Sports USA (576p),https://tvsen6.aynaott.com/beinsports/index.m3u8
 beIN SPORTS XTRA (1080p),https://bein-xtra-bein.amagi.tv/playlist.m3u8
@@ -517,12 +518,11 @@ Bicolor+ Premium 3 (720p),https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpre
 Bicolor+ Premium [Geo-blocked],https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
 Billiard TV (1080p) [Geo-blocked],https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 Boks TV (720p),http://31.148.48.15/Boks_TV/index.m3u8
-Brondby TV,https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
 LibreTV·全球新闻,#genre#
 2GB (1080p),https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
 3AW (1080p),https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
 4Dmas Noticias TV (1080p) [Not 24/7],https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8
-4TV News (576p),https://fta.ektv.in/live/647/master.m3u8
+4TV News (576p),https://cdn.pishow.tv/ott/live/1007/master.m3u8
 6PR (1080p),https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 6 TV Telugu (576p),https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 7 Info,https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
@@ -558,9 +558,9 @@ ABC News (Australia) (720p),https://abc-news-dmd-streams-1.akamaized.net/out/v1/
 ABC News (India) (1080p),https://stream.ottlive.co.in/abcnews/index.m3u8
 ABC News Live 1 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 ABC News Live 2 (720p),https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8
-ABC News Live 3 (720p),https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8
-ABC News Live 4 (720p),https://abcnews-streams.akamaized.net/hls/live/2023563/abcnewshudson4/master.m3u8
-ABC News Live 5 (720p),https://abcnews-streams.akamaized.net/hls/live/2023564/abcnewshudson5/master.m3u8
+ABC News Live 3 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
+ABC News Live 4 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8
+ABC News Live 5 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8
 ABC News Live 6 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8
 ABC News Live 7 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8
 ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
