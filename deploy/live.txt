@@ -531,6 +531,7 @@ LibreTV·全球新闻,#genre#
 10 TV (720p),https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 13 Siam Thai (1080p),https://live.x2.co.th/live/13livetv-th.m3u8
 24/7 Canal de Noticias (360p),https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
+24 Horas (Chile) (1080p),http://186.33.57.100:8000/play/a2sy/index.m3u8
 24 Kanal (720p),https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8
 24KZ (576p),https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv
 24 News (576p),https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
@@ -548,6 +549,7 @@ A2 CNN (1080p),https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playl
 A24 (1080p),http://138.59.227.20:8000/play/a05u/index.m3u8
 A24 Paraguay (1080p),https://a24-live.argosworkspace.com/a24/index.m3u8
 A Haber (1080p),https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+A Para (1080p),https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 Aaj Ki Khabar (1080p),https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 Aaj News (576p),http://115.42.65.142:9981/stream/channelid/750987367
 Aaj Tak (720p),https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8
@@ -567,8 +569,6 @@ ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c
 ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
 ABC News Live (720p),https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
-ABC-TV Paraguay,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8
-ABN Andhra Jyoti (1080p),https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
 LibreTV·全球电影,#genre#
 00s Replay,https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 4ever Cinema (1080p),http://stream.mcquack.net/258/index.m3u8
@@ -587,9 +587,9 @@ Afghan Nobel Movies (720p),https://live.relentlessinnovations.net:1936/afghannob
 Aflam (1080p),https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 Afra Film,https://afrafhls.wns.live/hls/stream.m3u8
 Alankar TV (720p),https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
+Alfa Dramas (720p),https://av.hellasnet.tv/rst/alf/index.m3u8
 All Time Movies (576p),https://fta.ektv.in/live/54/54_0.m3u8
 Allo Cine (1080p),https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-5km3zs4zs9sp0/allo.m3u8
-AMC (United States) (1080p) [Geo-blocked],http://41.205.93.154/AMC/index.m3u8
 AMC Europe Bulgary,http://212.70.131.37:8000/play/a05k
 AMC Europe Czech Republic,http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 AMC Europe Hungary,http://88.212.7.14/live/amc_hun/index.m3u8
@@ -708,7 +708,7 @@ Bhojpuri Cinema (720p),https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 BIZ Cinema (1080p),https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
 Blokbaster HD (1080p),http://stream.mcquack.net/364/index.m3u8
 Bollygold (1080p),https://jmp2.uk/stvp-IN4000600Q
-Bollywood HD (576p),http://176.118.197.101/Bollywood_HD/index.m3u8
+Bollywood HD (1080p),http://185.121.1.163:8083/Bollywood/index.m3u8
 Bollywood HD Russia (576p),https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 Bom Cine (576p),https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
 Boreal (720p) [Not 24/7],https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
@@ -791,4 +791,4 @@ Bober (576p),http://88.212.15.50/live/test_bober/playlist.m3u8
 Bober (576p),https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv
 Boks TV (576p),http://s7.merlive.am/BoxTV/index.m3u8
 Boks TV (576p),http://stream.mcquack.net/154/index.m3u8
-BRIDGE (576p),http://178.134.1.158:8081/BRIDGE/index.m3u8
+Bollywood HD (576p),http://176.118.197.101/Bollywood_HD/index.m3u8
