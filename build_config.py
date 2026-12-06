@@ -301,8 +301,7 @@ def build():
 
         def rank(s):
             h = health(s)
-            return (1 if h is None else 0,          # 不可达沉底最深（高于伦理，避免死源插在可用源前）
-                    1 if is_ethics(s) else 0,       # 伦理源次沉底
+            return (1 if h is None else 0,          # 不可达沉底最深
                     empty_tier(h),                  # 空壳分类越多越靠后
                     -(h[0] if h else 0),
                     -(h[1] if h else 0))
