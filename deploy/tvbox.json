@@ -398,40 +398,6 @@
    ]
   },
   {
-   "key": "New5327",
-   "name": "创享影视",
-   "type": 1,
-   "api": "http://ys.cxkjg.cn/api/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [
-    "电影",
-    "连续剧",
-    "综艺",
-    "动漫",
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "港台剧",
-    "日韩剧",
-    "欧美剧",
-    "体育",
-    "解说",
-    "写真",
-    "其他",
-    "资讯",
-    "公告",
-    "头条",
-    "演唱会"
-   ]
-  },
-  {
    "key": "csp_Bili",
    "name": "哔哩合集",
    "type": 3,
@@ -4595,7 +4561,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-06 10:39:38 UTC",
+ "_generated_at": "2026-12-06 10:41:26 UTC",
  "_generator": "build_config.py",
- "_site_count": 13
+ "_site_count": 12
 }
