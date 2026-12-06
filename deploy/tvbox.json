@@ -10,7 +10,7 @@
    "key": "MD",
    "name": "魔都",
    "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+   "api": "http://www.mdzyapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -102,44 +102,6 @@
     "动漫",
     "海外动漫",
     "短剧"
-   ]
-  },
-  {
-   "key": "非凡资源",
-   "name": "非凡资源",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
-   "categories": [
-    "动漫片",
-    "动作片",
-    "喜剧片",
-    "爱情片",
-    "科幻片",
-    "恐怖片",
-    "剧情片",
-    "战争片",
-    "国产剧",
-    "香港剧",
-    "韩国剧",
-    "欧美剧",
-    "记录片",
-    "台湾剧",
-    "日本剧",
-    "海外剧",
-    "泰国剧",
-    "大陆综艺",
-    "港台综艺",
-    "日韩综艺",
-    "欧美综艺",
-    "国产动漫",
-    "日韩动漫",
-    "欧美动漫",
-    "港台动漫",
-    "海外动漫",
-    "短剧",
-    "电影片",
-    "连续剧",
-    "综艺片"
    ]
   },
   {
@@ -4340,7 +4302,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-06 04:15:46 UTC",
+ "_generated_at": "2026-12-06 05:18:28 UTC",
  "_generator": "build_config.py",
- "_site_count": 10
+ "_site_count": 9
 }

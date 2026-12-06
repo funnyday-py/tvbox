@@ -16,12 +16,6 @@
    "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod"
   },
   {
-   "key": "非凡资源",
-   "name": "非凡资源",
-   "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/"
-  },
-  {
    "key": "天涯采集",
    "name": "影视 • 天涯",
    "type": 1,
@@ -31,7 +25,7 @@
    "key": "MD",
    "name": "魔都",
    "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/?ac=list",
+   "api": "http://www.mdzyapi.com/api.php/provide/vod/?ac=list",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
