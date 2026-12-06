@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """生成源健康看板，自动写进 README 的标记区段（借鉴 laoma528/awesome-zhuiju-free）。"""
 import json
+import re
 import os
 from datetime import datetime, timezone, timedelta
 
@@ -25,10 +26,27 @@ def main():
     probe = load("_vod_probe.json") or []
     cfg = load("tvbox.json") or {}
     check = load("vod_check.json") or []
+    proxy_check = load("vod_check_proxy.json") or []
+
+    # 中转源（局域网 9979）的体检数据在单独文件里，按 key 合并（中转优先）
+    merged = {r.get("key"): r for r in check if r.get("ok")}
+    for r in proxy_check:
+        if r.get("ok"):
+            merged[r.get("key")] = r
+    site_keys = [s.get("key") for s in cfg.get("sites", [])]
+    alive_sites = [merged[k] for k in site_keys if k in merged]
 
     alive = [r for r in probe if r.get("ok")]
     restricted = [r for r in probe if not r.get("ok") and r.get("restricted")]
     dead = [r for r in probe if not r.get("ok") and not r.get("restricted")]
+    if not probe:
+        # 本机没有 _vod_probe.json（Actions 才有）时，退化为按分类体检结果统计，
+        # 否则看板会显示"0 在线"，与实际不符
+        alive = alive_sites
+        restricted = []
+        dead = [{"name": s.get("name"), "reason": "无分类体检数据"}
+                for s in cfg.get("sites", [])
+                if str(s.get("type")) == "1" and s.get("key") not in merged]
     lives = cfg.get("lives") or []
     ch = sum(len(g.get("channels", [])) for g in lives)
     urls = sum(len(c.get("urls", [])) for g in lives for c in g.get("channels", []))
@@ -64,7 +82,7 @@ def main():
             lines.append("| …共 %d 个 | |" % len(dead))
         lines.append("")
 
-    healthy = sorted((r for r in check if r.get("ok")),
+    healthy = sorted(alive_sites,
                      key=lambda x: -len(x.get("good", [])))[:5]
     if healthy:
         lines += ["**🟢 分类最健康的前 5 个采集源**（首页默认源取第 1 名）：", ""]
@@ -73,14 +91,17 @@ def main():
                          % (r.get("name"), len(r.get("good", [])),
                             sum(c["total"] for c in r.get("good", []))))
 
+    lines.append(MARK_END)   # 块必须自带结束标记，否则每次运行都会被当成"没找到旧块"而追加
     block = "\n".join(lines)
 
     if os.path.exists(README):
         txt = open(README, encoding="utf-8").read()
-        if MARK_START in txt and MARK_END in txt:
-            pre = txt[:txt.index(MARK_START)]
-            post = txt[txt.index(MARK_END) + len(MARK_END):]
-            txt = pre + block + post
+        # 看板块多次运行会累积（历史逻辑每次只替换第一个），这里统一收敛成一个
+        pat = re.compile(re.escape(MARK_START) + r".*?" + re.escape(MARK_END), re.S)
+        if pat.search(txt):
+            # 先把所有历史看板块整体剥掉（历史上有多份累积），再把唯一一份追加到末尾
+            txt = "".join(pat.split(txt))
+            txt = txt.rstrip() + "\n\n" + block + "\n"
         else:
             txt = txt.rstrip() + "\n\n" + block + "\n"
         open(README, "w", encoding="utf-8").write(txt)
