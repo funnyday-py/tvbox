@@ -3,7 +3,7 @@
   "key": "New5327",
   "name": "创享影视",
   "ok": true,
-  "ms": 25651,
+  "ms": 23625,
   "class_total": 24,
   "good": [
    {
@@ -14,17 +14,17 @@
    {
     "id": 2,
     "name": "连续剧",
-    "total": 19979
+    "total": 21497
    },
    {
     "id": 3,
     "name": "综艺",
-    "total": 658
+    "total": 673
    },
    {
     "id": 4,
     "name": "动漫",
-    "total": 1107
+    "total": 1133
    },
    {
     "id": 6,
@@ -34,12 +34,12 @@
    {
     "id": 7,
     "name": "喜剧片",
-    "total": 259
+    "total": 264
    },
    {
     "id": 8,
     "name": "爱情片",
-    "total": 96
+    "total": 97
    },
    {
     "id": 9,
@@ -49,52 +49,52 @@
    {
     "id": 10,
     "name": "恐怖片",
-    "total": 408
+    "total": 415
    },
    {
     "id": 11,
     "name": "剧情片",
-    "total": 881
+    "total": 888
    },
    {
     "id": 12,
     "name": "战争片",
-    "total": 46
+    "total": 47
    },
    {
     "id": 13,
     "name": "国产剧",
-    "total": 572
+    "total": 578
    },
    {
     "id": 14,
     "name": "港台剧",
-    "total": 166
+    "total": 168
    },
    {
     "id": 15,
     "name": "日韩剧",
-    "total": 385
+    "total": 386
    },
    {
     "id": 16,
     "name": "欧美剧",
-    "total": 518
+    "total": 523
    },
    {
     "id": 20,
     "name": "体育",
-    "total": 608
+    "total": 1312
    },
    {
     "id": 21,
     "name": "解说",
-    "total": 277
+    "total": 651
    },
    {
     "id": 25,
     "name": "其他",
-    "total": 1978
+    "total": 4860
    }
   ],
   "empty": [
@@ -135,7 +135,7 @@
   "key": "建安采集",
   "name": "影视 • 建安",
   "ok": true,
-  "ms": 12005,
+  "ms": 12622,
   "class_total": 21,
   "good": [
    {
@@ -249,21 +249,10 @@
   "reason": ""
  },
  {
-  "key": "MaoTai",
-  "name": "茅台采集",
-  "ok": true,
-  "lan_proxy": true,
-  "ms": 0,
-  "class_total": 0,
-  "good": [],
-  "empty": [],
-  "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"
- },
- {
   "key": "非凡资源",
   "name": "非凡资源",
   "ok": true,
-  "ms": 20404,
+  "ms": 21636,
   "class_total": 31,
   "good": [
    {
@@ -430,7 +419,7 @@
   "key": "天涯采集",
   "name": "影视 • 天涯",
   "ok": true,
-  "ms": 9196,
+  "ms": 9609,
   "class_total": 39,
   "good": [
    {
@@ -634,32 +623,10 @@
   "reason": ""
  },
  {
-  "key": "HER",
-  "name": "黑木耳",
-  "ok": true,
-  "lan_proxy": true,
-  "ms": 0,
-  "class_total": 0,
-  "good": [],
-  "empty": [],
-  "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"
- },
- {
-  "key": "HongNiu",
-  "name": "红牛资源",
-  "ok": true,
-  "lan_proxy": true,
-  "ms": 0,
-  "class_total": 0,
-  "good": [],
-  "empty": [],
-  "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"
- },
- {
   "key": "MD",
   "name": "魔都",
   "ok": true,
-  "ms": 15972,
+  "ms": 19582,
   "class_total": 42,
   "good": [
    {
@@ -835,7 +802,7 @@
    {
     "id": 38,
     "name": "短剧",
-    "total": 36055
+    "total": 36059
    },
    {
     "id": 39,
@@ -876,49 +843,5 @@
    }
   ],
   "reason": ""
- },
- {
-  "key": "GuangSU",
-  "name": "光速",
-  "ok": true,
-  "lan_proxy": true,
-  "ms": 0,
-  "class_total": 0,
-  "good": [],
-  "empty": [],
-  "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"
- },
- {
-  "key": "Real360",
-  "name": "360资源",
-  "ok": true,
-  "lan_proxy": true,
-  "ms": 0,
-  "class_total": 0,
-  "good": [],
-  "empty": [],
-  "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"
- },
- {
-  "key": "jinying2",
-  "name": "金鹰资源",
-  "ok": true,
-  "lan_proxy": true,
-  "ms": 0,
-  "class_total": 0,
-  "good": [],
-  "empty": [],
-  "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"
- },
- {
-  "key": "jisu",
-  "name": "极速资源",
-  "ok": true,
-  "lan_proxy": true,
-  "ms": 0,
-  "class_total": 0,
-  "good": [],
-  "empty": [],
-  "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"
  }
 ]
