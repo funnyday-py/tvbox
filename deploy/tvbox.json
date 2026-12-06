@@ -1,73 +1,10 @@
 {
  "sites": [
   {
-   "key": "HER",
-   "name": "黑木耳",
-   "type": 1,
-   "api": "http://192.168.2.201:9979/heimuer",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "MaoTai",
-   "name": "茅台采集",
-   "type": 1,
-   "api": "http://192.168.2.201:9979/maotai",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "Real360",
-   "name": "360资源",
-   "type": 1,
-   "api": "http://192.168.2.201:9979/360",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "GuangSU",
-   "name": "光速",
-   "type": 1,
-   "api": "http://192.168.2.201:9979/guangsu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "HongNiu",
-   "name": "红牛资源",
-   "type": 1,
-   "api": "http://192.168.2.201:9979/hongniu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "建安采集",
    "name": "影视 • 建安",
    "type": 1,
    "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod"
-  },
-  {
-   "key": "jinying2",
-   "name": "金鹰资源",
-   "type": 1,
-   "api": "http://192.168.2.201:9979/jinying2",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
-   "key": "jisu",
-   "name": "极速资源",
-   "type": 1,
-   "api": "http://192.168.2.201:9979/jisu",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
   },
   {
    "key": "MD",
@@ -1935,7 +1872,7 @@
  "header": {},
  "wallpaper": "",
  "rules": [],
- "_generated_at": "2026-12-06 03:59:40 UTC",
+ "_generated_at": "2026-12-06 04:15:46 UTC",
  "_generator": "build_config.py",
- "_site_count": 17
+ "_site_count": 10
 }

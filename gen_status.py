@@ -26,13 +26,7 @@ def main():
     probe = load("_vod_probe.json") or []
     cfg = load("tvbox.json") or {}
     check = load("vod_check.json") or []
-    proxy_check = load("vod_check_proxy.json") or []
-
-    # 中转源（局域网 9979）的体检数据在单独文件里，按 key 合并（中转优先）
     merged = {r.get("key"): r for r in check if r.get("ok")}
-    for r in proxy_check:
-        if r.get("ok"):
-            merged[r.get("key")] = r
     site_keys = [s.get("key") for s in cfg.get("sites", [])]
     alive_sites = [merged[k] for k in site_keys if k in merged]
 
