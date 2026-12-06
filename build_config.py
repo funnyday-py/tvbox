@@ -256,7 +256,7 @@ def build():
         def health(s):
             r = checks.get(s.get("key"))
             if not r:
-                return (0, 0, 0)   # 未检测 = 排到已验证健康源之后
+                return None        # 不可达/未检测：不是"零空分类"，必须沉底
             return (len(r.get("good", [])),
                     sum(c["total"] for c in r.get("good", [])),
                     len(r.get("empty") or []))
@@ -265,15 +265,22 @@ def build():
         others = [s for s in cfg["sites"] if str(s.get("type")) != "1"]
         # 排序规则：
         #   1) 伦理/福利源沉底（TVBoxOSC 无分类隐藏）
-        #   2) 有空壳分类的源沉到全健康源之后（对齐其他成熟仓库：只用分类全有货的源）
-        #   3) 组内按健康分类数、内容量降序
-        t1.sort(key=lambda s: (1 if is_ethics(s) else 0,
-                               1 if health(s)[2] > 0 else 0,
-                               -health(s)[0], -health(s)[1]))
+        #   2) 不可达源沉底（2026-12-06 修：原先 health 返回 (0,0,0) 被当成"无空分类"，把死源顶到首页）
+        #   3) 有空壳分类的源沉到全健康源之后
+        #   4) 组内按健康分类数、内容量降序
+        def rank(s):
+            h = health(s)
+            return (1 if h is None else 0,          # 不可达沉底最深（高于伦理，避免死源插在可用源前）
+                    1 if is_ethics(s) else 0,       # 伦理源次沉底
+                    1 if (h and h[2] > 0) else 0,   # 有空壳分类的再往后
+                    -(h[0] if h else 0),
+                    -(h[1] if h else 0))
+        t1.sort(key=rank)
         cfg["sites"] = t1 + others
         if t1:
+            h0 = health(t1[0])
             print("首页默认源: %s（%d 个有效分类）"
-                  % (t1[0].get("name"), max(health(t1[0])[0], 0)))
+                  % (t1[0].get("name"), h0[0] if h0 else 0))
 
     # 5) 元信息（便于电视端排查）
     cfg["_generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")

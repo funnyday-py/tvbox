@@ -85,15 +85,6 @@
    "api": "https://bfzyapi.com/api.php/provide/vod"
   },
   {
-   "key": "New5168",
-   "name": "bdzy资源",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "GuangSU",
    "name": "光速",
    "type": 1,
