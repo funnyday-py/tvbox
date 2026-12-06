@@ -3,98 +3,108 @@
   "key": "New5327",
   "name": "创享影视",
   "ok": true,
-  "ms": 23625,
+  "ms": 36097,
   "class_total": 24,
   "good": [
    {
     "id": 1,
     "name": "电影",
-    "total": 423
+    "total": 458
    },
    {
     "id": 2,
     "name": "连续剧",
-    "total": 21497
+    "total": 24162
    },
    {
     "id": 3,
     "name": "综艺",
-    "total": 673
+    "total": 876
    },
    {
     "id": 4,
     "name": "动漫",
-    "total": 1133
+    "total": 1900
    },
    {
     "id": 6,
     "name": "动作片",
-    "total": 242
+    "total": 347
    },
    {
     "id": 7,
     "name": "喜剧片",
-    "total": 264
+    "total": 411
    },
    {
     "id": 8,
     "name": "爱情片",
-    "total": 97
+    "total": 171
    },
    {
     "id": 9,
     "name": "科幻片",
-    "total": 54
+    "total": 81
    },
    {
     "id": 10,
     "name": "恐怖片",
-    "total": 415
+    "total": 573
    },
    {
     "id": 11,
     "name": "剧情片",
-    "total": 888
+    "total": 1527
    },
    {
     "id": 12,
     "name": "战争片",
-    "total": 47
+    "total": 86
    },
    {
     "id": 13,
     "name": "国产剧",
-    "total": 578
+    "total": 854
    },
    {
     "id": 14,
     "name": "港台剧",
-    "total": 168
+    "total": 201
    },
    {
     "id": 15,
     "name": "日韩剧",
-    "total": 386
+    "total": 504
    },
    {
     "id": 16,
     "name": "欧美剧",
-    "total": 523
+    "total": 881
    },
    {
     "id": 20,
     "name": "体育",
-    "total": 1312
+    "total": 5005
    },
    {
     "id": 21,
     "name": "解说",
-    "total": 651
+    "total": 1765
+   },
+   {
+    "id": 23,
+    "name": "写真",
+    "total": 10
+   },
+   {
+    "id": 24,
+    "name": "伦理",
+    "total": 29
    },
    {
     "id": 25,
     "name": "其他",
-    "total": 4860
+    "total": 16691
    }
   ],
   "empty": [
@@ -117,16 +127,6 @@
     "id": 22,
     "name": "演唱会",
     "total": 0
-   },
-   {
-    "id": 23,
-    "name": "写真",
-    "total": 0
-   },
-   {
-    "id": 24,
-    "name": "伦理",
-    "total": 0
    }
   ],
   "reason": ""
@@ -135,7 +135,7 @@
   "key": "建安采集",
   "name": "影视 • 建安",
   "ok": true,
-  "ms": 12622,
+  "ms": 11569,
   "class_total": 21,
   "good": [
    {
@@ -249,177 +249,10 @@
   "reason": ""
  },
  {
-  "key": "非凡资源",
-  "name": "非凡资源",
-  "ok": true,
-  "ms": 21636,
-  "class_total": 31,
-  "good": [
-   {
-    "id": 4,
-    "name": "动漫片",
-    "total": 44
-   },
-   {
-    "id": 6,
-    "name": "动作片",
-    "total": 4608
-   },
-   {
-    "id": 7,
-    "name": "喜剧片",
-    "total": 7217
-   },
-   {
-    "id": 8,
-    "name": "爱情片",
-    "total": 2135
-   },
-   {
-    "id": 9,
-    "name": "科幻片",
-    "total": 1177
-   },
-   {
-    "id": 10,
-    "name": "恐怖片",
-    "total": 5204
-   },
-   {
-    "id": 11,
-    "name": "剧情片",
-    "total": 19967
-   },
-   {
-    "id": 12,
-    "name": "战争片",
-    "total": 413
-   },
-   {
-    "id": 13,
-    "name": "国产剧",
-    "total": 8463
-   },
-   {
-    "id": 14,
-    "name": "香港剧",
-    "total": 2340
-   },
-   {
-    "id": 15,
-    "name": "韩国剧",
-    "total": 1320
-   },
-   {
-    "id": 16,
-    "name": "欧美剧",
-    "total": 5492
-   },
-   {
-    "id": 20,
-    "name": "记录片",
-    "total": 1986
-   },
-   {
-    "id": 21,
-    "name": "台湾剧",
-    "total": 391
-   },
-   {
-    "id": 22,
-    "name": "日本剧",
-    "total": 1871
-   },
-   {
-    "id": 23,
-    "name": "海外剧",
-    "total": 183
-   },
-   {
-    "id": 24,
-    "name": "泰国剧",
-    "total": 824
-   },
-   {
-    "id": 25,
-    "name": "大陆综艺",
-    "total": 2482
-   },
-   {
-    "id": 26,
-    "name": "港台综艺",
-    "total": 760
-   },
-   {
-    "id": 27,
-    "name": "日韩综艺",
-    "total": 516
-   },
-   {
-    "id": 28,
-    "name": "欧美综艺",
-    "total": 353
-   },
-   {
-    "id": 29,
-    "name": "国产动漫",
-    "total": 2680
-   },
-   {
-    "id": 30,
-    "name": "日韩动漫",
-    "total": 5620
-   },
-   {
-    "id": 31,
-    "name": "欧美动漫",
-    "total": 1474
-   },
-   {
-    "id": 32,
-    "name": "港台动漫",
-    "total": 42
-   },
-   {
-    "id": 33,
-    "name": "海外动漫",
-    "total": 100
-   },
-   {
-    "id": 34,
-    "name": "伦理片",
-    "total": 1918
-   },
-   {
-    "id": 36,
-    "name": "短剧",
-    "total": 19876
-   }
-  ],
-  "empty": [
-   {
-    "id": 1,
-    "name": "电影片",
-    "total": 0
-   },
-   {
-    "id": 2,
-    "name": "连续剧",
-    "total": 0
-   },
-   {
-    "id": 3,
-    "name": "综艺片",
-    "total": 0
-   }
-  ],
-  "reason": ""
- },
- {
   "key": "天涯采集",
   "name": "影视 • 天涯",
   "ok": true,
-  "ms": 9609,
+  "ms": 8799,
   "class_total": 39,
   "good": [
    {
@@ -626,7 +459,7 @@
   "key": "MD",
   "name": "魔都",
   "ok": true,
-  "ms": 19582,
+  "ms": 10197,
   "class_total": 42,
   "good": [
    {
@@ -767,7 +600,7 @@
    {
     "id": 31,
     "name": "日本剧",
-    "total": 1861
+    "total": 1862
    },
    {
     "id": 32,
@@ -802,7 +635,7 @@
    {
     "id": 38,
     "name": "短剧",
-    "total": 36059
+    "total": 36071
    },
    {
     "id": 39,
@@ -817,7 +650,7 @@
    {
     "id": 42,
     "name": "AI漫剧",
-    "total": 3155
+    "total": 3174
    }
   ],
   "empty": [
