@@ -2,64 +2,15 @@
  {
   "key": "New5327",
   "name": "创享影视",
-  "ok": true,
-  "ms": 16973,
-  "class_total": 9,
-  "good": [
-   {
-    "id": 1,
-    "name": "电视剧",
-    "total": 15235
-   },
-   {
-    "id": 9,
-    "name": "电影",
-    "total": 40606
-   },
-   {
-    "id": 19,
-    "name": "记录片",
-    "total": 2500
-   },
-   {
-    "id": 20,
-    "name": "动漫",
-    "total": 9097
-   },
-   {
-    "id": 26,
-    "name": "综艺",
-    "total": 2934
-   },
-   {
-    "id": 31,
-    "name": "体育赛事",
-    "total": 9774
-   },
-   {
-    "id": 36,
-    "name": "短剧",
-    "total": 20895
-   },
-   {
-    "id": 43,
-    "name": "现代都市",
-    "total": 15937
-   },
-   {
-    "id": 44,
-    "name": "穿越年代",
-    "total": 2073
-   }
-  ],
-  "empty": [],
-  "reason": ""
+  "ok": false,
+  "reason": "分类接口失败: ReadTimeout",
+  "ms": 63261
  },
  {
   "key": "建安采集",
   "name": "影视 • 建安",
   "ok": true,
-  "ms": 4193,
+  "ms": 6357,
   "class_total": 21,
   "good": [
    {
@@ -75,7 +26,7 @@
    {
     "id": 4,
     "name": "动漫",
-    "total": 16295
+    "total": 16298
    },
    {
     "id": 6,
@@ -121,7 +72,7 @@
   "key": "MaoTai",
   "name": "茅台采集",
   "ok": true,
-  "ms": 11936,
+  "ms": 11165,
   "class_total": 54,
   "good": [
    {
@@ -147,12 +98,12 @@
    {
     "id": 5,
     "name": "纪录片",
-    "total": 5886
+    "total": 5887
    },
    {
     "id": 6,
     "name": "动作片",
-    "total": 6895
+    "total": 6896
    },
    {
     "id": 7,
@@ -162,7 +113,7 @@
    {
     "id": 8,
     "name": "喜剧片",
-    "total": 8763
+    "total": 8766
    },
    {
     "id": 9,
@@ -182,7 +133,7 @@
   "key": "非凡资源",
   "name": "非凡资源",
   "ok": true,
-  "ms": 3840,
+  "ms": 7284,
   "class_total": 31,
   "good": [
    {
@@ -193,7 +144,7 @@
    {
     "id": 6,
     "name": "动作片",
-    "total": 4606
+    "total": 4607
    },
    {
     "id": 7,
@@ -203,12 +154,12 @@
    {
     "id": 8,
     "name": "爱情片",
-    "total": 2134
+    "total": 2135
    },
    {
     "id": 9,
     "name": "科幻片",
-    "total": 1176
+    "total": 1177
    },
    {
     "id": 10,
@@ -244,18 +195,18 @@
   "key": "天涯采集",
   "name": "影视 • 天涯",
   "ok": true,
-  "ms": 1899,
+  "ms": 2588,
   "class_total": 39,
   "good": [
    {
     "id": 6,
     "name": "动作片",
-    "total": 5075
+    "total": 5076
    },
    {
     "id": 7,
     "name": "喜剧片",
-    "total": 1470
+    "total": 1472
    },
    {
     "id": 8,
@@ -270,7 +221,7 @@
    {
     "id": 10,
     "name": "恐怖片",
-    "total": 4764
+    "total": 4766
    },
    {
     "id": 11,
@@ -306,7 +257,7 @@
   "key": "LinagZi",
   "name": "量子资源",
   "ok": true,
-  "ms": 7727,
+  "ms": 10256,
   "class_total": 40,
   "good": [
    {
@@ -368,23 +319,23 @@
   "key": "HER",
   "name": "黑木耳",
   "ok": true,
-  "ms": 3397,
+  "ms": 4917,
   "class_total": 62,
   "good": [
    {
     "id": "5",
     "name": "动作片",
-    "total": 5247
+    "total": 5248
    },
    {
     "id": "6",
     "name": "喜剧片",
-    "total": 6662
+    "total": 6663
    },
    {
     "id": "7",
     "name": "爱情片",
-    "total": 3220
+    "total": 3219
    },
    {
     "id": "8",
@@ -399,7 +350,7 @@
    {
     "id": "10",
     "name": "剧情片",
-    "total": 14992
+    "total": 14995
    }
   ],
   "empty": [
@@ -430,7 +381,7 @@
   "key": "电影天堂",
   "name": "影视 • 电影天堂",
   "ok": true,
-  "ms": 883,
+  "ms": 2563,
   "class_total": 32,
   "good": [
    {
@@ -446,7 +397,7 @@
    {
     "id": 8,
     "name": "爱情片",
-    "total": 1850
+    "total": 1851
    },
    {
     "id": 9,
@@ -492,18 +443,18 @@
   "key": "HongNiu",
   "name": "红牛资源",
   "ok": true,
-  "ms": 1493,
+  "ms": 2579,
   "class_total": 44,
   "good": [
    {
     "id": 5,
     "name": "动作片",
-    "total": 5323
+    "total": 5324
    },
    {
     "id": 6,
     "name": "喜剧片",
-    "total": 5855
+    "total": 5856
    },
    {
     "id": 7,
@@ -523,7 +474,7 @@
    {
     "id": 10,
     "name": "剧情片",
-    "total": 16184
+    "total": 16187
    }
   ],
   "empty": [
@@ -554,13 +505,13 @@
   "key": "MD",
   "name": "魔都",
   "ok": true,
-  "ms": 2405,
+  "ms": 4493,
   "class_total": 42,
   "good": [
    {
     "id": 1,
     "name": "国产动漫",
-    "total": 2631
+    "total": 2632
    },
    {
     "id": 2,
@@ -580,7 +531,7 @@
    {
     "id": 5,
     "name": "动漫电影",
-    "total": 2138
+    "total": 2140
    },
    {
     "id": 6,
@@ -590,7 +541,7 @@
    {
     "id": 10,
     "name": "动作片",
-    "total": 3107
+    "total": 3111
    }
   ],
   "empty": [
@@ -616,7 +567,7 @@
   "key": "暴风",
   "name": "暴风",
   "ok": true,
-  "ms": 4463,
+  "ms": 6379,
   "class_total": 48,
   "good": [
    {
@@ -627,7 +578,7 @@
    {
     "id": 21,
     "name": "动作片",
-    "total": 5150
+    "total": 5152
    },
    {
     "id": 22,
@@ -652,7 +603,7 @@
    {
     "id": 26,
     "name": "剧情片",
-    "total": 18987
+    "total": 18993
    },
    {
     "id": 27,
@@ -662,7 +613,7 @@
    {
     "id": 28,
     "name": "纪录片",
-    "total": 1757
+    "total": 1758
    },
    {
     "id": 29,
@@ -677,18 +628,18 @@
   "key": "New5168",
   "name": "bdzy资源",
   "ok": true,
-  "ms": 2991,
+  "ms": 2859,
   "class_total": 54,
   "good": [
    {
     "id": 6,
     "name": "动作片",
-    "total": 4985
+    "total": 4986
    },
    {
     "id": 7,
     "name": "喜剧片",
-    "total": 4675
+    "total": 4677
    },
    {
     "id": 8,
@@ -703,7 +654,7 @@
    {
     "id": 10,
     "name": "恐怖片",
-    "total": 3447
+    "total": 3449
    },
    {
     "id": 11,
@@ -739,18 +690,18 @@
   "key": "GuangSU",
   "name": "光速",
   "ok": true,
-  "ms": 1522,
+  "ms": 2169,
   "class_total": 44,
   "good": [
    {
     "id": 6,
     "name": "动作片",
-    "total": 5357
+    "total": 5358
    },
    {
     "id": 7,
     "name": "喜剧片",
-    "total": 2007
+    "total": 2008
    },
    {
     "id": 8,
@@ -765,7 +716,7 @@
    {
     "id": 10,
     "name": "剧情片",
-    "total": 20343
+    "total": 20346
    },
    {
     "id": 11,
@@ -801,18 +752,18 @@
   "key": "KuaiChe",
   "name": "快车资源",
   "ok": true,
-  "ms": 1751,
+  "ms": 2537,
   "class_total": 59,
   "good": [
    {
     "id": 6,
     "name": "动作片",
-    "total": 5121
+    "total": 5122
    },
    {
     "id": 7,
     "name": "喜剧片",
-    "total": 8099
+    "total": 8101
    },
    {
     "id": 8,
@@ -827,12 +778,12 @@
    {
     "id": 10,
     "name": "恐怖片",
-    "total": 4557
+    "total": 4559
    },
    {
     "id": 11,
     "name": "剧情片",
-    "total": 22814
+    "total": 22815
    }
   ],
   "empty": [
@@ -864,20 +815,20 @@
   "name": "360资源",
   "ok": false,
   "reason": "分类接口失败: ConnectTimeout",
-  "ms": 61259
+  "ms": 61257
  },
  {
   "key": "jinying2",
   "name": "金鹰资源",
   "ok": false,
   "reason": "分类接口失败: ConnectTimeout",
-  "ms": 61257
+  "ms": 61265
  },
  {
   "key": "jisu",
   "name": "极速资源",
   "ok": false,
   "reason": "分类接口失败: ConnectTimeout",
-  "ms": 61260
+  "ms": 61255
  }
 ]
