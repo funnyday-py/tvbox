@@ -212,6 +212,8 @@ def build():
         except Exception:
             checks_all = {}
         for s in cfg.get("sites", []):
+            if ":9979" in str(s.get("api", "")):
+                continue        # 中转源的上游已剥掉伦理分类，无需白名单
             r = checks_all.get(s.get("key"))
             if not r:
                 continue
@@ -238,15 +240,34 @@ def build():
     #    （解决"开机进来点分类是空的"——空壳一级分类是源站数据结构，无法隐藏，
     #     只能让默认源本身就是健康的）
     check_path = os.path.join(DEPLOY, "vod_check.json")
+    proxy_check_path = os.path.join(DEPLOY, "vod_check_proxy.json")
     if os.path.exists(check_path):
         try:
             checks = {r["key"]: r for r in json.load(open(check_path, encoding="utf-8"))
                       if r.get("ok")}
         except Exception:
             checks = {}
+        # 中转源（局域网 9979）在 Actions 里探测不到，健康数据由本机
+        # check_proxy_classes.py 实测后随仓库提交，这里合并进来（覆盖旧的失败记录）
+        if os.path.exists(proxy_check_path):
+            try:
+                for r in json.load(open(proxy_check_path, encoding="utf-8")):
+                    if r.get("ok"):
+                        checks[r["key"]] = r
+                print("合并中转健康数据: %d 条"
+                      % len([1 for r in json.load(open(proxy_check_path, encoding="utf-8"))
+                             if r.get("ok")]))
+            except Exception as e:
+                print("[warn] 中转健康数据解析失败: %s" % e)
+
+        def is_proxy(s):
+            """走本地中转的源：伦理分类已在上游被剥掉，不算伦理源"""
+            return ":9979" in str(s.get("api", ""))
 
         def is_ethics(s):
             """带伦理/福利分类的源 -> 沉底（TVBoxOSC 无分类隐藏，只能调排序）"""
+            if is_proxy(s):
+                return False
             r = checks.get(s.get("key"))
             if not r:
                 return False
@@ -257,22 +278,32 @@ def build():
             r = checks.get(s.get("key"))
             if not r:
                 return None        # 不可达/未检测：不是"零空分类"，必须沉底
-            return (len(r.get("good", [])),
-                    sum(c["total"] for c in r.get("good", [])),
-                    len(r.get("empty") or []))
+            good = len(r.get("good", []))
+            empty = len(r.get("empty") or [])
+            ct = r.get("class_total") or (good + empty)
+            return (good,
+                    sum(c["total"] for c in r.get("good", []) if c.get("total")),
+                    empty,
+                    ct)
 
         t1 = [s for s in cfg["sites"] if str(s.get("type")) == "1"]
         others = [s for s in cfg["sites"] if str(s.get("type")) != "1"]
         # 排序规则：
         #   1) 伦理/福利源沉底（TVBoxOSC 无分类隐藏）
         #   2) 不可达源沉底（2026-12-06 修：原先 health 返回 (0,0,0) 被当成"无空分类"，把死源顶到首页）
-        #   3) 有空壳分类的源沉到全健康源之后
+        #   3) 空壳分类越多越靠后（分三档：无空壳 / 少量空壳≤35% / 空壳过半）
         #   4) 组内按健康分类数、内容量降序
+        def empty_tier(h):
+            if not h or h[2] == 0:
+                return 0
+            total = h[3] or (h[0] + h[2])
+            return 2 if total and h[2] / total > 0.35 else 1
+
         def rank(s):
             h = health(s)
             return (1 if h is None else 0,          # 不可达沉底最深（高于伦理，避免死源插在可用源前）
                     1 if is_ethics(s) else 0,       # 伦理源次沉底
-                    1 if (h and h[2] > 0) else 0,   # 有空壳分类的再往后
+                    empty_tier(h),                  # 空壳分类越多越靠后
                     -(h[0] if h else 0),
                     -(h[1] if h else 0))
         t1.sort(key=rank)

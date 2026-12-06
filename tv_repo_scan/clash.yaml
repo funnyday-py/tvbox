@@ -1,0 +1,157 @@
+# ggboom 订阅（自动生成）
+# 节点来源：funnyday-py/ggboom ADD.txt —— VLESS + WS + TLS
+mixed-port: 7890
+allow-lan: true
+bind-address: '*'
+mode: rule
+log-level: info
+ipv6: false
+external-controller: 127.0.0.1:9090
+
+proxies:
+  - name: "ADD-非CF站-01"
+    type: vless
+    server: www.postman.com
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+  - name: "ADD-非CF站-02"
+    type: vless
+    server: 104.17.170.218
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+  - name: "ADD-非CF站-03"
+    type: vless
+    server: 104.17.116.123
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+  - name: "ADD-非CF站-04"
+    type: vless
+    server: www.speedtest.net
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+  - name: "ADD-CF站-01"
+    type: vless
+    server: 104.24.0.1
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&proxyip=160.16.103.102"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+  - name: "ADD-CF站-02"
+    type: vless
+    server: 104.17.104.166
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&proxyip=38.65.9.111"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+  - name: "ADD-CF站-03"
+    type: vless
+    server: www.ox.ac.uk
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&proxyip=38.58.108.84"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+  - name: "ADD-CF站-04"
+    type: vless
+    server: 104.18.58.130
+    port: 443
+    uuid: f2afba09-d83b-43d1-b2df-f149941c4623
+    udp: true
+    tls: true
+    servername: vpn.cnzxmdd.cc.cd
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "/?ed=2048&proxyip=64.49.28.173"
+      headers:
+        Host: vpn.cnzxmdd.cc.cd
+
+proxy-groups:
+  - name: "节点选择"
+    type: select
+    proxies:
+      - 自动测速
+      - "ADD-非CF站-01"
+      - "ADD-非CF站-02"
+      - "ADD-非CF站-03"
+      - "ADD-非CF站-04"
+      - "ADD-CF站-01"
+      - "ADD-CF站-02"
+      - "ADD-CF站-03"
+      - "ADD-CF站-04"
+      - DIRECT
+  - name: "自动测速"
+    type: url-test
+    url: "http://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+    proxies:
+      - "ADD-非CF站-01"
+      - "ADD-非CF站-02"
+      - "ADD-非CF站-03"
+      - "ADD-非CF站-04"
+      - "ADD-CF站-01"
+      - "ADD-CF站-02"
+      - "ADD-CF站-03"
+      - "ADD-CF站-04"
+
+rules:
+  - DOMAIN-SUFFIX,cn,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,节点选择

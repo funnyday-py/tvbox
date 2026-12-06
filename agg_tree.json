@@ -1,0 +1,1339 @@
+{
+  "sha": "4a886a1ca2ea2cd41ada00d61a214c313c34e21f",
+  "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/4a886a1ca2ea2cd41ada00d61a214c313c34e21f",
+  "tree": [
+    {
+      "path": ".claude",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a66ea33316775b29485a60edc5cc9c8037d8e9df",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/a66ea33316775b29485a60edc5cc9c8037d8e9df"
+    },
+    {
+      "path": ".claude/CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6df75530683d9dbf4a0225bf4ae183e2997f278b",
+      "size": 8655,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/6df75530683d9dbf4a0225bf4ae183e2997f278b"
+    },
+    {
+      "path": ".claude/EVOLUTION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fbf2d3093dcda658b0cf82277c9a7a2f24946d5",
+      "size": 1274,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/1fbf2d3093dcda658b0cf82277c9a7a2f24946d5"
+    },
+    {
+      "path": ".claude/agents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "18f012400b92cb1b2b192645c4415f54efcf4804",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/18f012400b92cb1b2b192645c4415f54efcf4804"
+    },
+    {
+      "path": ".claude/agents/code-reviewer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9abc4752e6c453c6cc6a9d2c17aafbfbca09acd8",
+      "size": 1950,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/9abc4752e6c453c6cc6a9d2c17aafbfbca09acd8"
+    },
+    {
+      "path": ".claude/agents/evolution-runner.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62ccdba724f25769259fcfbb124e8abb2f6ca896",
+      "size": 1569,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/62ccdba724f25769259fcfbb124e8abb2f6ca896"
+    },
+    {
+      "path": ".claude/agents/feedback-observer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5410c6b33297eb3759330a3740feb63bcc912544",
+      "size": 1550,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/5410c6b33297eb3759330a3740feb63bcc912544"
+    },
+    {
+      "path": ".claude/agents/frontend-designer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc3f911001fe1eea2304f331d21f1c72d21e35b9",
+      "size": 1927,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/dc3f911001fe1eea2304f331d21f1c72d21e35b9"
+    },
+    {
+      "path": ".claude/hooks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2ca3d2aea018c6072c2011550c95ddd356d76522",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/2ca3d2aea018c6072c2011550c95ddd356d76522"
+    },
+    {
+      "path": ".claude/hooks/check-evolution.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b3bb727f919d9ef2f50ef3e0701cacc4f1508266",
+      "size": 542,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/b3bb727f919d9ef2f50ef3e0701cacc4f1508266"
+    },
+    {
+      "path": ".claude/hooks/detect-feedback-signal.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b2ebe7096e04e2a77e6da0158a7bb3434bc1eace",
+      "size": 1181,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/b2ebe7096e04e2a77e6da0158a7bb3434bc1eace"
+    },
+    {
+      "path": ".claude/hooks/stop-gate.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "21824ae51034812cd2184bcd17858130a58c7e9b",
+      "size": 670,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/21824ae51034812cd2184bcd17858130a58c7e9b"
+    },
+    {
+      "path": ".claude/settings.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c25c52b9e6c9d804ac169a6087d10e37fda22fa7",
+      "size": 1163,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c25c52b9e6c9d804ac169a6087d10e37fda22fa7"
+    },
+    {
+      "path": ".claude/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d33b9ebd15d424e81b91df997044e03a551cf5e2",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/d33b9ebd15d424e81b91df997044e03a551cf5e2"
+    },
+    {
+      "path": ".claude/skills/design",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "99bba41c95ce387c0e9a6226de21bebdf16fd179",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/99bba41c95ce387c0e9a6226de21bebdf16fd179"
+    },
+    {
+      "path": ".claude/skills/design/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37b2abf2d23ffc7a9afeb5a901069fa09910f941",
+      "size": 9462,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/37b2abf2d23ffc7a9afeb5a901069fa09910f941"
+    },
+    {
+      "path": ".claude/skills/design/templates",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "72498dca5769f56c1c0c4d758da04e976606e3d7",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/72498dca5769f56c1c0c4d758da04e976606e3d7"
+    },
+    {
+      "path": ".claude/skills/design/templates/layout-plan-template.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8a96e8cc125a68d198a2ac13b19ec977d64fbfd",
+      "size": 2723,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a8a96e8cc125a68d198a2ac13b19ec977d64fbfd"
+    },
+    {
+      "path": ".claude/skills/dev",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3136362b357d8298c08f5bc0324eea3d80f5c3d0",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/3136362b357d8298c08f5bc0324eea3d80f5c3d0"
+    },
+    {
+      "path": ".claude/skills/dev/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1215f347e671bb0b84847060826d6c130f3a39ab",
+      "size": 4136,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/1215f347e671bb0b84847060826d6c130f3a39ab"
+    },
+    {
+      "path": ".claude/skills/evolution-engine",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ec7ee36f42017a8435d6cb4ad7136277f8e2c536",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/ec7ee36f42017a8435d6cb4ad7136277f8e2c536"
+    },
+    {
+      "path": ".claude/skills/evolution-engine/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1eebb178401f92b1be10bcfbe037807134e8b05",
+      "size": 2765,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/b1eebb178401f92b1be10bcfbe037807134e8b05"
+    },
+    {
+      "path": ".claude/skills/feedback-writer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d65a03ecc8e22832047530ffbf9f4a027731c742",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/d65a03ecc8e22832047530ffbf9f4a027731c742"
+    },
+    {
+      "path": ".claude/skills/feedback-writer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c31ee04e84e6b981d951d030a84a77b9d44f1871",
+      "size": 3324,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c31ee04e84e6b981d951d030a84a77b9d44f1871"
+    },
+    {
+      "path": ".claude/skills/plan",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fc2af90911f3accb1ea274682bdffb45c016ea8c",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/fc2af90911f3accb1ea274682bdffb45c016ea8c"
+    },
+    {
+      "path": ".claude/skills/plan/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7bbcd1641faa50ffee2f4b4b4a30c6d6d146165",
+      "size": 8187,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/d7bbcd1641faa50ffee2f4b4b4a30c6d6d146165"
+    },
+    {
+      "path": ".claude/skills/review",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dd85a694f15a2180b87d7d3a8384dfee119aaf97",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/dd85a694f15a2180b87d7d3a8384dfee119aaf97"
+    },
+    {
+      "path": ".claude/skills/review/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a862e5baab9e1c8768d16076783047bfe2f9485",
+      "size": 4783,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/4a862e5baab9e1c8768d16076783047bfe2f9485"
+    },
+    {
+      "path": ".dockerignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29d076a07b5e7954eea1081b201abe5158e75590",
+      "size": 74,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/29d076a07b5e7954eea1081b201abe5158e75590"
+    },
+    {
+      "path": ".env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e61d7ec363269362842b2934e2ae6b1e33895c0d",
+      "size": 719,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/e61d7ec363269362842b2934e2ae6b1e33895c0d"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f99392ed7673e47011b6434747f32109232db6bf",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/f99392ed7673e47011b6434747f32109232db6bf"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d58b6224b37506514bb3941a02c1858a0ce1d37e",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/d58b6224b37506514bb3941a02c1858a0ce1d37e"
+    },
+    {
+      "path": ".github/workflows/docker-publish.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0b53baf9fe3b28a9e9860b774460447b46414e8",
+      "size": 1377,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c0b53baf9fe3b28a9e9860b774460447b46414e8"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a84e02ba3d3a7a3f7e341c9ffdd953a191a50e75",
+      "size": 530,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a84e02ba3d3a7a3f7e341c9ffdd953a191a50e75"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "996d45b20103da870b7121fa788a13af63c2dc03",
+      "size": 2993,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/996d45b20103da870b7121fa788a13af63c2dc03"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57c0ec42559b735296197fa6b4a114b4d5b7a9f2",
+      "size": 4397,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/57c0ec42559b735296197fa6b4a114b4d5b7a9f2"
+    },
+    {
+      "path": "Dockerfile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db3d6db60be6467a94c1148c42c6a3c685f23d53",
+      "size": 691,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/db3d6db60be6467a94c1148c42c6a3c685f23d53"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26ec0e85603105c929779ba35e579941d6e0f27f",
+      "size": 6489,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/26ec0e85603105c929779ba35e579941d6e0f27f"
+    },
+    {
+      "path": "android",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5713605276723e72848cab3a953587b333f56b13",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/5713605276723e72848cab3a953587b333f56b13"
+    },
+    {
+      "path": "android/app",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "299dabe03f98e8a91b2bc22fe802796334bb4bee",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/299dabe03f98e8a91b2bc22fe802796334bb4bee"
+    },
+    {
+      "path": "android/app/CMakeLists.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8b261f3c0dc4de61b9495ea85eb9d2dabc45452",
+      "size": 630,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c8b261f3c0dc4de61b9495ea85eb9d2dabc45452"
+    },
+    {
+      "path": "android/app/build.gradle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b1225731a8311a11306be93371e69df4472146a",
+      "size": 2139,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/0b1225731a8311a11306be93371e69df4472146a"
+    },
+    {
+      "path": "android/app/proguard-rules.pro",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a02e483a46ba4dca7ed39c7fe564c3a85f48c9ab",
+      "size": 183,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a02e483a46ba4dca7ed39c7fe564c3a85f48c9ab"
+    },
+    {
+      "path": "android/app/src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7f9c1b701e444d610fcdde291fc88543dd0c3d82",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/7f9c1b701e444d610fcdde291fc88543dd0c3d82"
+    },
+    {
+      "path": "android/app/src/main",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "20db467e05e45e84db0dd39bf4fa1a80f6460738",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/20db467e05e45e84db0dd39bf4fa1a80f6460738"
+    },
+    {
+      "path": "android/app/src/main/AndroidManifest.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa9a9e7689bb2c42402c39925e15974c12e89de7",
+      "size": 2165,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/aa9a9e7689bb2c42402c39925e15974c12e89de7"
+    },
+    {
+      "path": "android/app/src/main/cpp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d259db5780ec466140027d73622b103d4be811d7",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/d259db5780ec466140027d73622b103d4be811d7"
+    },
+    {
+      "path": "android/app/src/main/cpp/native-lib.cpp",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c87cd486f6c1e8a50f360b90e56ae077e84c1cf",
+      "size": 3178,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/0c87cd486f6c1e8a50f360b90e56ae077e84c1cf"
+    },
+    {
+      "path": "android/app/src/main/java",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5a6fa69bcd87985b3d74f5c13c7f3d927984cbb8",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/5a6fa69bcd87985b3d74f5c13c7f3d927984cbb8"
+    },
+    {
+      "path": "android/app/src/main/java/com",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "16690f084be33d51439f16c60b04c934a4473317",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/16690f084be33d51439f16c60b04c934a4473317"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "52bea95224479d8f3fa479b9032d7b44e84fbb98",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/52bea95224479d8f3fa479b9032d7b44e84fbb98"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "15688d092e0c114e0226b0bdc8dfe7ad3d56572f",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/15688d092e0c114e0226b0bdc8dfe7ad3d56572f"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg/AdminActivity.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8d8430af6d4340a002fd44291634d60a1d86021",
+      "size": 2439,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c8d8430af6d4340a002fd44291634d60a1d86021"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg/BootReceiver.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0413e21d70d20627af1e2bed7ccf66148c269c8d",
+      "size": 1095,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/0413e21d70d20627af1e2bed7ccf66148c269c8d"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg/MainActivity.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01f0f4f374e60b9da354180ad580254851e2b9c0",
+      "size": 7856,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/01f0f4f374e60b9da354180ad580254851e2b9c0"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg/NetUtil.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44d17afda5a9e2e2cfff0b0ee09a239463e74ad6",
+      "size": 1342,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/44d17afda5a9e2e2cfff0b0ee09a239463e74ad6"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg/NodeBridge.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd88597f2c6800aebe98985cfe026fa6a003f55b",
+      "size": 666,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/fd88597f2c6800aebe98985cfe026fa6a003f55b"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg/NodeService.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e74f9ecc9066b5ca2715143e64c60aab8eb68a47",
+      "size": 8580,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/e74f9ecc9066b5ca2715143e64c60aab8eb68a47"
+    },
+    {
+      "path": "android/app/src/main/java/com/rio/tvboxagg/TokenStore.kt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7dcbcba4ef58d5cce377b07214aa680b483683e",
+      "size": 2461,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/b7dcbcba4ef58d5cce377b07214aa680b483683e"
+    },
+    {
+      "path": "android/app/src/main/res",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8caf3c11e8a9de405dc882bdb85a1a7ed623f765",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/8caf3c11e8a9de405dc882bdb85a1a7ed623f765"
+    },
+    {
+      "path": "android/app/src/main/res/layout",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "efdbfba0b4f1cfc57072a5eb0221c96c357cb0f8",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/efdbfba0b4f1cfc57072a5eb0221c96c357cb0f8"
+    },
+    {
+      "path": "android/app/src/main/res/layout/activity_main.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d12927c4f8f3f46ce6e1283ccfe7d63645b271bf",
+      "size": 4185,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/d12927c4f8f3f46ce6e1283ccfe7d63645b271bf"
+    },
+    {
+      "path": "android/app/src/main/res/values",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "23c2e4c657fef97acdaacf56ad320f76b26e77fa",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/23c2e4c657fef97acdaacf56ad320f76b26e77fa"
+    },
+    {
+      "path": "android/app/src/main/res/values/strings.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ffbbe7cbfdaa78f840da27fb679147a3bd72772",
+      "size": 77,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/3ffbbe7cbfdaa78f840da27fb679147a3bd72772"
+    },
+    {
+      "path": "android/app/src/main/res/values/themes.xml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b3a72c0532c94e36c8cbf565207aa77e17f1816",
+      "size": 107,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/8b3a72c0532c94e36c8cbf565207aa77e17f1816"
+    },
+    {
+      "path": "android/build.gradle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ef203e6f1b5df5860b1a64bf5d2d073da3919e5",
+      "size": 435,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/6ef203e6f1b5df5860b1a64bf5d2d073da3919e5"
+    },
+    {
+      "path": "android/gradle.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e79f41771d434f9a95b415eef2ccd6ff8506beb",
+      "size": 115,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/8e79f41771d434f9a95b415eef2ccd6ff8506beb"
+    },
+    {
+      "path": "android/gradle",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "844934edd368aec13d096b877a47f629599e6d71",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/844934edd368aec13d096b877a47f629599e6d71"
+    },
+    {
+      "path": "android/gradle/wrapper",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c2a805e9eaeb8a07ab6ddc0cae9863c2c85619a7",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/c2a805e9eaeb8a07ab6ddc0cae9863c2c85619a7"
+    },
+    {
+      "path": "android/gradle/wrapper/gradle-wrapper.jar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6b961fd5a86aa5fbfe90f707c3138408be7c718",
+      "size": 54329,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/f6b961fd5a86aa5fbfe90f707c3138408be7c718"
+    },
+    {
+      "path": "android/gradle/wrapper/gradle-wrapper.properties",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c043938f0e4b8d54fd299dcd3e2dfff7a55e1774",
+      "size": 228,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c043938f0e4b8d54fd299dcd3e2dfff7a55e1774"
+    },
+    {
+      "path": "android/gradlew",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cccdd3d517fc5249beaefa600691cf150f2fa3e6",
+      "size": 5296,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/cccdd3d517fc5249beaefa600691cf150f2fa3e6"
+    },
+    {
+      "path": "android/gradlew.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9553162f122c71b34635112e717c3e733b5b212",
+      "size": 2176,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/f9553162f122c71b34635112e717c3e733b5b212"
+    },
+    {
+      "path": "android/nodejs-project-template",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "95eea49840b166dcd9a0cccaf4ed6e92ae07b81a",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/95eea49840b166dcd9a0cccaf4ed6e92ae07b81a"
+    },
+    {
+      "path": "android/nodejs-project-template/main.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a04c87dd1bcfa6dbf6d11f15b960758e4aed929",
+      "size": 1442,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/8a04c87dd1bcfa6dbf6d11f15b960758e4aed929"
+    },
+    {
+      "path": "android/settings.gradle",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a25a6605f08382b2d5ce54d57a045197937e563",
+      "size": 467,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/3a25a6605f08382b2d5ce54d57a045197937e563"
+    },
+    {
+      "path": "docker-compose.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f77d5d50a3d9c8da8b5a68c003314003ac92f397",
+      "size": 753,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/f77d5d50a3d9c8da8b5a68c003314003ac92f397"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eb9ac8af93724aa26018895869f8ba64c281ee7f",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/eb9ac8af93724aa26018895869f8ba64c281ee7f"
+    },
+    {
+      "path": "docs/2026-04-21-JSON导入与名称定制.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a91876dfb05c976a0e57d34fc908a673fcb09948",
+      "size": 7967,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a91876dfb05c976a0e57d34fc908a673fcb09948"
+    },
+    {
+      "path": "docs/2026-04-21-搜索去重聚合与测速.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40f42860ec86c6d725dac182c9320f96e6cdf436",
+      "size": 8383,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/40f42860ec86c6d725dac182c9320f96e6cdf436"
+    },
+    {
+      "path": "docs/2026-04-22-CF-Worker图片伪装配置解码.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc994ecfefe58c2f01ea40fb043542a94cf0c59",
+      "size": 8704,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/0cc994ecfefe58c2f01ea40fb043542a94cf0c59"
+    },
+    {
+      "path": "docs/2026-04-22-TVBox-Pro图片代理支持.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc092f14e855633f89b894e8e43ab1e77652c8c9",
+      "size": 2950,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/bc092f14e855633f89b894e8e43ab1e77652c8c9"
+    },
+    {
+      "path": "docs/2026-04-22-前端布局-主题切换白天黑夜.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b9bf7a89a62e6ceb91a757de3f99ca6095b9d64",
+      "size": 9260,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/5b9bf7a89a62e6ceb91a757de3f99ca6095b9d64"
+    },
+    {
+      "path": "docs/2026-04-22-前端布局-源健康状态展示.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da4d1cf2c3e51c14da26e0436210fd4283af63a4",
+      "size": 19726,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/da4d1cf2c3e51c14da26e0436210fd4283af63a4"
+    },
+    {
+      "path": "docs/2026-04-22-前端布局-管理后台整体优化.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34c77872da1a1929418fb68367020fdddf90f667",
+      "size": 16887,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/34c77872da1a1929418fb68367020fdddf90f667"
+    },
+    {
+      "path": "docs/2026-04-22-定时任务可配置与站点可达性过滤.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68c7fe06d540d71cd262cd04941f12cd4778f157",
+      "size": 4388,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/68c7fe06d540d71cd262cd04941f12cd4778f157"
+    },
+    {
+      "path": "docs/2026-04-22-源接口健康监控.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cf73419b400ad6813032e24970454cb45f31934",
+      "size": 5288,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/1cf73419b400ad6813032e24970454cb45f31934"
+    },
+    {
+      "path": "docs/2026-04-23-UA修复与测速开关.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f11b65ed9ca775b21eb7ac45b5b8343b9d817cd7",
+      "size": 1681,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/f11b65ed9ca775b21eb7ac45b5b8343b9d817cd7"
+    },
+    {
+      "path": "docs/2026-04-24-JAR仓库管理体系.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ce28c2ffc89c86bf96466fcac0f903c551d4b03",
+      "size": 2650,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/0ce28c2ffc89c86bf96466fcac0f903c551d4b03"
+    },
+    {
+      "path": "docs/2026-04-26-搜索源智能筛选与配额控制.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffe846752c22cfe812071b90edc06d692c5cbdc6",
+      "size": 4696,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/ffe846752c22cfe812071b90edc06d692c5cbdc6"
+    },
+    {
+      "path": "docs/2026-04-26-网盘扫码登录与Cookie统一管理.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bc6ebe22eab0213ebc90fd9eb47acc0a49627fa",
+      "size": 18862,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/7bc6ebe22eab0213ebc90fd9eb47acc0a49627fa"
+    },
+    {
+      "path": "docs/2026-04-28-配置编辑器屏蔽优化与Docker-IP检测.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4780502b4451863c7ab528f62ed0cf265cb254ed",
+      "size": 6251,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/4780502b4451863c7ab528f62ed0cf265cb254ed"
+    },
+    {
+      "path": "docs/2026-05-04-直播源-type-泄漏-CF-子请求修复.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f3643a4908d3e9df2f563dd165831aa564a07b8",
+      "size": 7469,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/5f3643a4908d3e9df2f563dd165831aa564a07b8"
+    },
+    {
+      "path": "docs/2026-05-04-直播源频道级合并与测速排序.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b42feb960c64e816883589f37f069978afbfb3f",
+      "size": 10081,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/2b42feb960c64e816883589f37f069978afbfb3f"
+    },
+    {
+      "path": "docs/2026-05-05-MacCMS本地模式API代理.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bab3c75a0886f19d79123d7d7614f5779027190a",
+      "size": 6978,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/bab3c75a0886f19d79123d7d7614f5779027190a"
+    },
+    {
+      "path": "docs/2026-05-05-MacCMS边缘函数代理回退.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc1a6e303730d30f44ed0adac22f405b6a7162c3",
+      "size": 5908,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/bc1a6e303730d30f44ed0adac22f405b6a7162c3"
+    },
+    {
+      "path": "docs/2026-06-07-移植tvbox-auxiliary优秀功能.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "545666cefd3323532428ca24c8f3d2ad46a33661",
+      "size": 12865,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/545666cefd3323532428ca24c8f3d2ad46a33661"
+    },
+    {
+      "path": "docs/2026-06-07-站点验活升级.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "636aab0790bd75ea9b7940a3a0efcb7fb8e3a3cd",
+      "size": 4650,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/636aab0790bd75ea9b7940a3a0efcb7fb8e3a3cd"
+    },
+    {
+      "path": "docs/2026-06-10-配置构建器Builder.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05c6ee160edc429cac1cbf55528a83099493c2f3",
+      "size": 8054,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/05c6ee160edc429cac1cbf55528a83099493c2f3"
+    },
+    {
+      "path": "docs/goal-builder.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ab4fc6f480fc4b3ddb10057c7ad66479fd10974",
+      "size": 9168,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/2ab4fc6f480fc4b3ddb10057c7ad66479fd10974"
+    },
+    {
+      "path": "docs/公众号-v2-局域网部署.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43791c445ace962fbcde2179eaf91c3e5d16d712",
+      "size": 7093,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/43791c445ace962fbcde2179eaf91c3e5d16d712"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c94f7229a7da4c90d95c76efdc6a3b49f11a88e",
+      "size": 87452,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/1c94f7229a7da4c90d95c76efdc6a3b49f11a88e"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96180bda52ba8fd444a9d3b39ff0983123714763",
+      "size": 955,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/96180bda52ba8fd444a9d3b39ff0983123714763"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3bbbf4e8037978eccda3402e76beabed7532330c",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/3bbbf4e8037978eccda3402e76beabed7532330c"
+    },
+    {
+      "path": "scripts/build-apk.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f07ae09bd501880ead305fd270c66d1be34cf233",
+      "size": 3748,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/f07ae09bd501880ead305fd270c66d1be34cf233"
+    },
+    {
+      "path": "scripts/build.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "992a4daabe5579cce8f558af9a55f4a0f2d5b8d3",
+      "size": 1417,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/992a4daabe5579cce8f558af9a55f4a0f2d5b8d3"
+    },
+    {
+      "path": "scripts/fetch-libnode.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0866b58ffdf58c7ad5fca7c77d7b865d868b349e",
+      "size": 1292,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/0866b58ffdf58c7ad5fca7c77d7b865d868b349e"
+    },
+    {
+      "path": "scripts/install-node.ps1",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8a419b922e58bada22502399716c54d2e31848fe",
+      "size": 3900,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/8a419b922e58bada22502399716c54d2e31848fe"
+    },
+    {
+      "path": "scripts/preflight.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e91018c149525325653d606d0b51b23098e1501e",
+      "size": 3345,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/e91018c149525325653d606d0b51b23098e1501e"
+    },
+    {
+      "path": "scripts/release.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "858ab9834d2bc8e39cf0f185b8da494dd6b8a4ad",
+      "size": 2919,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/858ab9834d2bc8e39cf0f185b8da494dd6b8a4ad"
+    },
+    {
+      "path": "scripts/session-log.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18c1bdf8809c40a839f46a937f558f57e98b935a",
+      "size": 1571,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/18c1bdf8809c40a839f46a937f558f57e98b935a"
+    },
+    {
+      "path": "scripts/start.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a967ec2399f4f6376b25ab868db3e7374a49f59a",
+      "size": 6149,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a967ec2399f4f6376b25ab868db3e7374a49f59a"
+    },
+    {
+      "path": "scripts/statusline.sh",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91858efa18e636a7ecf7c58c0134ee658fbf910e",
+      "size": 1181,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/91858efa18e636a7ecf7c58c0134ee658fbf910e"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bfc155fe53d24dd86b4c0226e947636e5b40894c",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/bfc155fe53d24dd86b4c0226e947636e5b40894c"
+    },
+    {
+      "path": "src/aggregator.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b76cf8234203e101095585c44da8ed0b6d3efcad",
+      "size": 30929,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/b76cf8234203e101095585c44da8ed0b6d3efcad"
+    },
+    {
+      "path": "src/cf-entry.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb744672bf22e32fe88122a41ce9965650f87bfd",
+      "size": 2433,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/bb744672bf22e32fe88122a41ce9965650f87bfd"
+    },
+    {
+      "path": "src/core",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "141afdc036ed2a6c36686ab15b6426d67edaadef",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/141afdc036ed2a6c36686ab15b6426d67edaadef"
+    },
+    {
+      "path": "src/core/admin.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "032faa34d19208f1a67a900ac26ca01abd6a7c31",
+      "size": 90433,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/032faa34d19208f1a67a900ac26ca01abd6a7c31"
+    },
+    {
+      "path": "src/core/base-url.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "724ba85620c553963211de9c948b72dbfb4f58e8",
+      "size": 2045,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/724ba85620c553963211de9c948b72dbfb4f58e8"
+    },
+    {
+      "path": "src/core/blacklist.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51766cdf8a57c363b8ae069bc1e435204b596255",
+      "size": 8085,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/51766cdf8a57c363b8ae069bc1e435204b596255"
+    },
+    {
+      "path": "src/core/builder-export.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d2cad4159fcd4a6173469619855bb121b950f88",
+      "size": 8903,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/7d2cad4159fcd4a6173469619855bb121b950f88"
+    },
+    {
+      "path": "src/core/builder-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55fc4ab4d8a0cccb14e4773075a506da89b36193",
+      "size": 4045,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/55fc4ab4d8a0cccb14e4773075a506da89b36193"
+    },
+    {
+      "path": "src/core/builder-ui.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a5539102c24165e09540a59d84f32a2fea00a6e",
+      "size": 26199,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/2a5539102c24165e09540a59d84f32a2fea00a6e"
+    },
+    {
+      "path": "src/core/channel-probe.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "978d590d438d7a0f67aebbb77a7cb14e31ecfe2c",
+      "size": 10501,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/978d590d438d7a0f67aebbb77a7cb14e31ecfe2c"
+    },
+    {
+      "path": "src/core/cleaner.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83c832cc17d24acc1beea4bcc6677f686155fa24",
+      "size": 2026,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/83c832cc17d24acc1beea4bcc6677f686155fa24"
+    },
+    {
+      "path": "src/core/cloud-login.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db6a2d5c72ec23c159b438158024b65c328888a6",
+      "size": 25217,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/db6a2d5c72ec23c159b438158024b65c328888a6"
+    },
+    {
+      "path": "src/core/config-editor.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf5023c84708322bd25c374d00d2f1aeed8436ed",
+      "size": 29579,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/cf5023c84708322bd25c374d00d2f1aeed8436ed"
+    },
+    {
+      "path": "src/core/config.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3589109d04067c3fd07cd2b7b8e64671091691aa",
+      "size": 3899,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/3589109d04067c3fd07cd2b7b8e64671091691aa"
+    },
+    {
+      "path": "src/core/credential-injector.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bcd59f579ff2e89fbe3e703e065d95e1c1842efb",
+      "size": 8549,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/bcd59f579ff2e89fbe3e703e065d95e1c1842efb"
+    },
+    {
+      "path": "src/core/credential-risk.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca7e13340034e6072f73180a7681be3639440a4b",
+      "size": 7765,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/ca7e13340034e6072f73180a7681be3639440a4b"
+    },
+    {
+      "path": "src/core/credential-store.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88e768b00398bb14b3ab9cc3fc657582daa1881f",
+      "size": 4568,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/88e768b00398bb14b3ab9cc3fc657582daa1881f"
+    },
+    {
+      "path": "src/core/dashboard.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a529810367df8e43c5b21eb12b890c1800aca960",
+      "size": 22169,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a529810367df8e43c5b21eb12b890c1800aca960"
+    },
+    {
+      "path": "src/core/decoder.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a208b0e68e757704ff07c5b7af811a049dfc96e4",
+      "size": 7845,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a208b0e68e757704ff07c5b7af811a049dfc96e4"
+    },
+    {
+      "path": "src/core/dedup.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4736782b643c704e2f05a9778c986e63a8f6ff2e",
+      "size": 6659,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/4736782b643c704e2f05a9778c986e63a8f6ff2e"
+    },
+    {
+      "path": "src/core/fetcher.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24ac45e9fac9d3309307d90e9381f9cec4911055",
+      "size": 12848,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/24ac45e9fac9d3309307d90e9381f9cec4911055"
+    },
+    {
+      "path": "src/core/group-order.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28821188c959c4ba3a6acf8c9cb8e5444476a3a2",
+      "size": 2328,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/28821188c959c4ba3a6acf8c9cb8e5444476a3a2"
+    },
+    {
+      "path": "src/core/jar-proxy.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f79a350d0f82d7f72fc8dfe80bc2c9554771ce40",
+      "size": 5059,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/f79a350d0f82d7f72fc8dfe80bc2c9554771ce40"
+    },
+    {
+      "path": "src/core/live-merger.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a04c0011ffa190da49b4e9eb0b2a95f88ed2cff",
+      "size": 18253,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/4a04c0011ffa190da49b4e9eb0b2a95f88ed2cff"
+    },
+    {
+      "path": "src/core/live-source.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8082ae34d65242a56e491e56c757ec0a1bf2e829",
+      "size": 4895,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/8082ae34d65242a56e491e56c757ec0a1bf2e829"
+    },
+    {
+      "path": "src/core/logger.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02a62e24c82c03a8ee932a4951c98d8f2c8331ed",
+      "size": 2192,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/02a62e24c82c03a8ee932a4951c98d8f2c8331ed"
+    },
+    {
+      "path": "src/core/maccms.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c436ed531d3c1a21368605b8f0bc110ccb6039ab",
+      "size": 3272,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c436ed531d3c1a21368605b8f0bc110ccb6039ab"
+    },
+    {
+      "path": "src/core/merger.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb6c473fd231d50e78e5776f5457d5e6a59c518c",
+      "size": 8366,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/eb6c473fd231d50e78e5776f5457d5e6a59c518c"
+    },
+    {
+      "path": "src/core/parser.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f063600eed7be0b7627e0aed223562153ba03a84",
+      "size": 6389,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/f063600eed7be0b7627e0aed223562153ba03a84"
+    },
+    {
+      "path": "src/core/search-quota.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cff584f990c7fdc7c95a617ac8551e53bfaab244",
+      "size": 3008,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/cff584f990c7fdc7c95a617ac8551e53bfaab244"
+    },
+    {
+      "path": "src/core/shared-styles.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8057acebe00ff56b77b852767b65a3c7101068f0",
+      "size": 17561,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/8057acebe00ff56b77b852767b65a3c7101068f0"
+    },
+    {
+      "path": "src/core/shared-ui.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44994592ca24f68da1a9e4f9b586a7f7284ba36e",
+      "size": 7358,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/44994592ca24f68da1a9e4f9b586a7f7284ba36e"
+    },
+    {
+      "path": "src/core/source-scraper.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75cd3ad17026947cd5967e15c604c1526aceee54",
+      "size": 6764,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/75cd3ad17026947cd5967e15c604c1526aceee54"
+    },
+    {
+      "path": "src/core/speedtest.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e499904332f90e84344038370cb09e76774fbc6",
+      "size": 6145,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/2e499904332f90e84344038370cb09e76774fbc6"
+    },
+    {
+      "path": "src/core/types.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86a337ed7b92cc346ad7becaf420d3a54d1c3014",
+      "size": 8196,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/86a337ed7b92cc346ad7becaf420d3a54d1c3014"
+    },
+    {
+      "path": "src/core/version.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9d5e42ff59f5f50c8411a1391df28f268518993",
+      "size": 281,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/b9d5e42ff59f5f50c8411a1391df28f268518993"
+    },
+    {
+      "path": "src/node-entry.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92c60e4107cd8e88c1932b83232efecdb2ef0bfa",
+      "size": 8581,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/92c60e4107cd8e88c1932b83232efecdb2ef0bfa"
+    },
+    {
+      "path": "src/routes.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1db59a6fb11aa62845491f36700ea94cd501c771",
+      "size": 73844,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/1db59a6fb11aa62845491f36700ea94cd501c771"
+    },
+    {
+      "path": "src/routes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "34b347524b17b5e4acfad05e56158db48c9a40e1",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/34b347524b17b5e4acfad05e56158db48c9a40e1"
+    },
+    {
+      "path": "src/routes/builder.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f6e7f0014f9ab5bf8b87dce427976033b073aac",
+      "size": 6185,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/1f6e7f0014f9ab5bf8b87dce427976033b073aac"
+    },
+    {
+      "path": "src/routes/channel-probe-admin.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e40ccb3764a8d6c66e1b7e7c532c4c6e14b76c7",
+      "size": 2446,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/4e40ccb3764a8d6c66e1b7e7c532c4c6e14b76c7"
+    },
+    {
+      "path": "src/static",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed928d0171bdbfddca3a19d16c20554fda5a68f7",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/ed928d0171bdbfddca3a19d16c20554fda5a68f7"
+    },
+    {
+      "path": "src/static/fonts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6ddcf00757998272c17ca6798274f43a1eb4f74d",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/6ddcf00757998272c17ca6798274f43a1eb4f74d"
+    },
+    {
+      "path": "src/static/fonts/jetbrains-mono-latin-ext.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01769d9e63d89d35d21547fdcfe84382a68cfe7c",
+      "size": 15196,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/01769d9e63d89d35d21547fdcfe84382a68cfe7c"
+    },
+    {
+      "path": "src/static/fonts/jetbrains-mono-latin.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd5102a44c763f1cfe9f2b199fd5d7257491c0dd",
+      "size": 40404,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/cd5102a44c763f1cfe9f2b199fd5d7257491c0dd"
+    },
+    {
+      "path": "src/static/fonts/outfit-latin-ext.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c54ceec800d486b63e4812d54f0d62d83eeacd4f",
+      "size": 14808,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/c54ceec800d486b63e4812d54f0d62d83eeacd4f"
+    },
+    {
+      "path": "src/static/fonts/outfit-latin.woff2",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85e3332e6d9430f3c6b158843ceb6d3f95743f8a",
+      "size": 32292,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/85e3332e6d9430f3c6b158843ceb6d3f95743f8a"
+    },
+    {
+      "path": "src/storage",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "51bc8f685150df5d31ae00cb13fbf98abebaff34",
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/trees/51bc8f685150df5d31ae00cb13fbf98abebaff34"
+    },
+    {
+      "path": "src/storage/interface.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a9761df7540448031b7a85088d3777208e6a190",
+      "size": 159,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/7a9761df7540448031b7a85088d3777208e6a190"
+    },
+    {
+      "path": "src/storage/json-file.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0feb14b5b176a855706da88ea06c5fe6fb188d8f",
+      "size": 947,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/0feb14b5b176a855706da88ea06c5fe6fb188d8f"
+    },
+    {
+      "path": "src/storage/kv.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "996a859acc403fe02d45695a8d7c26a22e6405e0",
+      "size": 340,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/996a859acc403fe02d45695a8d7c26a22e6405e0"
+    },
+    {
+      "path": "src/storage/sqlite.ts",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf24c31bb419083a01186ce16674020495cb6e37",
+      "size": 1134,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/bf24c31bb419083a01186ce16674020495cb6e37"
+    },
+    {
+      "path": "start.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a47b984b2424caafc71c757f96819bb0e8b68a50",
+      "size": 251,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/a47b984b2424caafc71c757f96819bb0e8b68a50"
+    },
+    {
+      "path": "start.command",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2865541c8f5b1d568c3e3de44fc5c58319b6d03d",
+      "size": 3463,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/2865541c8f5b1d568c3e3de44fc5c58319b6d03d"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a9d79a35318d27090a781dc517e648f8719cba5",
+      "size": 382,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/4a9d79a35318d27090a781dc517e648f8719cba5"
+    },
+    {
+      "path": "tsconfig.node.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2485971f3bda932bd96476789e695df9e8d423ec",
+      "size": 584,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/2485971f3bda932bd96476789e695df9e8d423ec"
+    },
+    {
+      "path": "wrangler.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d9dea2f1fefdab01960dcf2b4e931550b015358",
+      "size": 869,
+      "url": "https://api.github.com/repos/riowang88/tvbox-source-aggregator/git/blobs/9d9dea2f1fefdab01960dcf2b4e931550b015358"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "name": "ADD-非CF站-01",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "www.postman.com",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048",
+   "encryption": "none"
+  }
+ },
+ {
+  "name": "ADD-非CF站-02",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "104.17.170.218",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048",
+   "encryption": "none"
+  }
+ },
+ {
+  "name": "ADD-非CF站-03",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "104.17.116.123",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048",
+   "encryption": "none"
+  }
+ },
+ {
+  "name": "ADD-非CF站-04",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "www.speedtest.net",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048",
+   "encryption": "none"
+  }
+ },
+ {
+  "name": "ADD-CF站-01",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "104.24.0.1",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048&proxyip=160.16.103.102",
+   "encryption": "none"
+  }
+ },
+ {
+  "name": "ADD-CF站-02",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "104.17.104.166",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048&proxyip=38.65.9.111",
+   "encryption": "none"
+  }
+ },
+ {
+  "name": "ADD-CF站-03",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "www.ox.ac.uk",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048&proxyip=38.58.108.84",
+   "encryption": "none"
+  }
+ },
+ {
+  "name": "ADD-CF站-04",
+  "uuid": "f2afba09-d83b-43d1-b2df-f149941c4623",
+  "server": "104.18.58.130",
+  "port": 443,
+  "params": {
+   "security": "tls",
+   "type": "ws",
+   "host": "vpn.cnzxmdd.cc.cd",
+   "fp": "chrome",
+   "sni": "vpn.cnzxmdd.cc.cd",
+   "path": "/?ed=2048&proxyip=64.49.28.173",
+   "encryption": "none"
+  }
+ }
+]

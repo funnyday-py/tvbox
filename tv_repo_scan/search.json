@@ -1,0 +1,891 @@
+{
+ "tvbox": [
+  {
+   "full_name": "GitHubDaily/GitHubDaily",
+   "stars": 48436,
+   "pushed": "2025-12-31",
+   "lang": null,
+   "desc": "坚持分享 GitHub 上高质量、有趣实用的开源技术教程、开发者工具、编程网站、技术资讯。A list cool, interesting projects of GitHub.",
+   "archived": false,
+   "topics": [
+    "ai",
+    "algorithms-and-data-structures",
+    "backend",
+    "developer-tools",
+    "development"
+   ]
+  },
+  {
+   "full_name": "youhunwl/TVAPP",
+   "stars": 28252,
+   "pushed": "2026-11-12",
+   "lang": "JavaScript",
+   "desc": " 收集全网 Android TV电视盒子应用，涵盖影视、直播、K歌、工具、游戏等类型，整理优质APK资源，支持便捷下载与自动更新。提供安全验证、分类索引与兼容性标注，助力用户打造家庭影音娱乐中心！            ",
+   "archived": false,
+   "topics": [
+    "android",
+    "android-tv",
+    "apk",
+    "app",
+    "tv"
+   ]
+  },
+  {
+   "full_name": "Igglybuff/awesome-piracy",
+   "stars": 26921,
+   "pushed": "2023-06-18",
+   "lang": "HTML",
+   "desc": "A curated list of awesome warez and piracy links",
+   "archived": true,
+   "topics": [
+    "audiobooks",
+    "awesome-list",
+    "comics",
+    "ebooks",
+    "movies"
+   ]
+  },
+  {
+   "full_name": "LibreSpark/LibreTV",
+   "stars": 24576,
+   "pushed": "2026-11-11",
+   "lang": "TypeScript",
+   "desc": "一分钟搭建影视站，支持Docker等部署方式",
+   "archived": false,
+   "topics": [
+    "css",
+    "film",
+    "html",
+    "movie-web-app",
+    "movies-and-cinemas"
+   ]
+  },
+  {
+   "full_name": "j4Uq/TVBoxOSC",
+   "stars": 18212,
+   "pushed": "2026-11-12",
+   "lang": null,
+   "desc": "",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "laoma528/awesome-zhuiju-free",
+   "stars": 15389,
+   "pushed": "2026-11-12",
+   "lang": "JavaScript",
+   "desc": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
+   "archived": false,
+   "topics": [
+    "awesome-list",
+    "bt-search",
+    "chinese",
+    "cloud-drive-search",
+    "free"
+   ]
+  },
+  {
+   "full_name": "qist/tvbox",
+   "stars": 12843,
+   "pushed": "2026-11-12",
+   "lang": "JavaScript",
+   "desc": "OK影视、tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "hectorqin/reader",
+   "stars": 11094,
+   "pushed": "2026-11-12",
+   "lang": "TypeScript",
+   "desc": "",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "liu673cn/bug",
+   "stars": 10311,
+   "pushed": "2023-12-19",
+   "lang": "HTML",
+   "desc": "TVbox开源版（空壳-自行配置）",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "ophub/amlogic-s9xxx-armbian",
+   "stars": 10311,
+   "pushed": "2026-11-08",
+   "lang": "Shell",
+   "desc": "Supports running Armbian on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s9",
+   "archived": false,
+   "topics": [
+    "a311d",
+    "allwinner",
+    "amlogic",
+    "armbian",
+    "debian"
+   ]
+  },
+  {
+   "full_name": "joevess/IPTV",
+   "stars": 10274,
+   "pushed": "2024-12-31",
+   "lang": null,
+   "desc": "IPTV直播源抓取 自动整合hao趣网直播源+TVBox直播源+其他网上直播源 择取分辨率、速度最佳视频流 定期更新",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "rooktwo/rectg",
+   "stars": 9389,
+   "pushed": "2026-11-08",
+   "lang": "Python",
+   "desc": "Telegram频道群组推荐",
+   "archived": false,
+   "topics": [
+    "telegram"
+   ]
+  },
+  {
+   "full_name": "xiaoyaDev/xiaoya-alist",
+   "stars": 8526,
+   "pushed": "2026-10-31",
+   "lang": "Shell",
+   "desc": "小雅Alist的相关周边",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "gaotianliuyun/gao",
+   "stars": 8189,
+   "pushed": "2024-11-17",
+   "lang": "JavaScript",
+   "desc": "FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "itgoyo/TelegramGroup",
+   "stars": 6485,
+   "pushed": "2026-10-27",
+   "lang": null,
+   "desc": "2026最新悄咪咪收集的10000+个Telegram群和频道合集，附全网最有趣好用的机器人BOT🤖，聚合电报导航、电报推荐各种高质量站点。",
+   "archived": false,
+   "topics": [
+    "telegram",
+    "telegram-api",
+    "telegram-bot",
+    "telegram-bot-api",
+    "telegram-bots"
+   ]
+  }
+ ],
+ "androidtv": [
+  {
+   "full_name": "chrisbanes/tivi",
+   "stars": 6716,
+   "pushed": "2024-11-12",
+   "lang": "Kotlin",
+   "desc": "Tivi is a TV show tracking Android app, which connects to trakt.tv",
+   "archived": true,
+   "topics": [
+    "android-application",
+    "jetpack-compose",
+    "kotlin",
+    "kotlin-coroutines",
+    "kotlin-multiplatform-mobile"
+   ]
+  },
+  {
+   "full_name": "czy0729/Bangumi",
+   "stars": 6240,
+   "pushed": "2026-11-11",
+   "lang": "TypeScript",
+   "desc": ":electron: An unofficial https://bgm.tv ui first app client for Android and iOS, built with React Native. 一个无广",
+   "archived": false,
+   "topics": [
+    "android",
+    "android-app",
+    "bangumi",
+    "design",
+    "expo"
+   ]
+  },
+  {
+   "full_name": "cirosantilli/china-dictatorship",
+   "stars": 3340,
+   "pushed": "2026-02-05",
+   "lang": "HTML",
+   "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造",
+   "archived": false,
+   "topics": [
+    "996",
+    "censorship",
+    "censorship-circumvention",
+    "china",
+    "china-dictatorship"
+   ]
+  },
+  {
+   "full_name": "UweTrottmann/SeriesGuide",
+   "stars": 2167,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "Track your favorite TV shows and movies with this Android app",
+   "archived": false,
+   "topics": [
+    "android",
+    "android-application",
+    "kotlin",
+    "movies",
+    "seriesguide"
+   ]
+  },
+  {
+   "full_name": "gege-circle/.github",
+   "stars": 2095,
+   "pushed": "2025-10-04",
+   "lang": null,
+   "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community p",
+   "archived": false,
+   "topics": [
+    "a-soul",
+    "acfun",
+    "bilibili",
+    "china",
+    "gege-circle"
+   ]
+  },
+  {
+   "full_name": "udhaykumarbala/cleanyourtv-app",
+   "stars": 2031,
+   "pushed": "2026-11-03",
+   "lang": "Kotlin",
+   "desc": "A community-built phone app for Clean Your TV: clean up an Android TV from your phone. No laptop, no coding ag",
+   "archived": false,
+   "topics": [
+    "adb",
+    "android-tv",
+    "debloat",
+    "fire-tv",
+    "google-tv"
+   ]
+  },
+  {
+   "full_name": "man15h/tellyscope",
+   "stars": 1958,
+   "pushed": "2026-11-06",
+   "lang": "Kotlin",
+   "desc": "Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. Just 3 MB, no tra",
+   "archived": false,
+   "topics": [
+    "android",
+    "androidtv",
+    "googletv",
+    "privacy"
+   ]
+  },
+  {
+   "full_name": "Generator/Awesome-Android-TV-FOSS-Apps",
+   "stars": 1673,
+   "pushed": "2026-11-10",
+   "lang": null,
+   "desc": "A curated list of FOSS Android TV apps",
+   "archived": false,
+   "topics": [
+    "android",
+    "androidtv",
+    "foss",
+    "smarttv"
+   ]
+  },
+  {
+   "full_name": "chadyi/StudyOnTV",
+   "stars": 1474,
+   "pushed": "2026-11-12",
+   "lang": "JavaScript",
+   "desc": "StudyOnTV (Tiledaoti TV) — open-source Android TV app where kids unlock screen time by answering questions. Ru",
+   "archived": false,
+   "topics": [
+    "android",
+    "android-tv",
+    "children",
+    "digital-wellbeing",
+    "edtech"
+   ]
+  },
+  {
+   "full_name": "android/tv-samples",
+   "stars": 1285,
+   "pushed": "2026-10-30",
+   "lang": "Kotlin",
+   "desc": "Multiple samples showing best practices in app development on Android TV.",
+   "archived": false,
+   "topics": [
+    "android-tv",
+    "java",
+    "kotlin",
+    "sample",
+    "samples"
+   ]
+  },
+  {
+   "full_name": "aiyakuaile/easy_tv_live",
+   "stars": 1162,
+   "pushed": "2026-11-09",
+   "lang": "Dart",
+   "desc": "Easy TV Live App, a lightweight IPTV player, supports all platforms and Android TV big screens. Welcome to dow",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "aston314/hongguo-tv-releases",
+   "stars": 1103,
+   "pushed": "2026-11-12",
+   "lang": null,
+   "desc": "红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo sh",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "KeyRotate/LibreTV-App",
+   "stars": 1068,
+   "pushed": "2025-06-08",
+   "lang": "JavaScript",
+   "desc": "LibreTV 跨平台客户端（Android, Windows, Linux, MacOS等），直装免部署",
+   "archived": false,
+   "topics": [
+    "android",
+    "app",
+    "douban",
+    "linux",
+    "macos"
+   ]
+  },
+  {
+   "full_name": "giejay/Immich-Android-TV",
+   "stars": 923,
+   "pushed": "2026-10-16",
+   "lang": "Kotlin",
+   "desc": "An Android TV app for the self hosted photos and videos backup solution.",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "S0und/S0undTV",
+   "stars": 868,
+   "pushed": "2026-10-31",
+   "lang": null,
+   "desc": "An alternative app to watch the Twitch streaming service for Android TV devices",
+   "archived": false,
+   "topics": [
+    "androidtv",
+    "streaming",
+    "twitch"
+   ]
+  }
+ ],
+ "livetv": [
+  {
+   "full_name": "horsemail/yourtv",
+   "stars": 1358,
+   "pushed": "2026-08-25",
+   "lang": "Kotlin",
+   "desc": "安卓电视直播APK：IPTV/網頁視頻支持X5，可自定義源(支持webview://格式)，IPTV支持畫中畫和熄屏播放。 Android TV Live APK: IPTV/web video supports X5,",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "aiyakuaile/easy_tv_live",
+   "stars": 1162,
+   "pushed": "2026-11-09",
+   "lang": "Dart",
+   "desc": "Easy TV Live App, a lightweight IPTV player, supports all platforms and Android TV big screens. Welcome to dow",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "HTWMedia/HTV",
+   "stars": 834,
+   "pushed": "2026-11-11",
+   "lang": "Dart",
+   "desc": "📺 免费无广告的电视直播 App｜央视/卫视/地方台｜手机与电视盒子通用｜Free IPTV live TV player for Android & Android TV",
+   "archived": false,
+   "topics": [
+    "android",
+    "android-tv",
+    "catchup",
+    "cctv",
+    "chinese-tv"
+   ]
+  }
+ ],
+ "mediaclient": [
+  {
+   "full_name": "clash-verge-rev/clash-verge-rev",
+   "stars": 157987,
+   "pushed": "2026-11-12",
+   "lang": "Rust",
+   "desc": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+   "archived": false,
+   "topics": [
+    "clash",
+    "clash-meta",
+    "clash-verge",
+    "linux",
+    "mac"
+   ]
+  },
+  {
+   "full_name": "2dust/v2rayN",
+   "stars": 120472,
+   "pushed": "2026-11-11",
+   "lang": "C#",
+   "desc": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
+   "archived": false,
+   "topics": [
+    "proxy",
+    "shadowsocks",
+    "socks5",
+    "trojan",
+    "v2fly"
+   ]
+  },
+  {
+   "full_name": "axios/axios",
+   "stars": 109395,
+   "pushed": "2026-11-11",
+   "lang": "JavaScript",
+   "desc": "Promise based HTTP client for the browser and node.js",
+   "archived": false,
+   "topics": [
+    "hacktoberfest",
+    "http-client",
+    "javascript",
+    "nodejs",
+    "promise"
+   ]
+  },
+  {
+   "full_name": "2dust/v2rayNG",
+   "stars": 65766,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "A V2Ray client for Android, support Xray core and v2fly core",
+   "archived": false,
+   "topics": [
+    "android",
+    "proxy",
+    "shadowsocks",
+    "socks5",
+    "trojan"
+   ]
+  },
+  {
+   "full_name": "chen08209/FlClash",
+   "stars": 62811,
+   "pushed": "2026-11-04",
+   "lang": "Dart",
+   "desc": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+   "archived": false,
+   "topics": [
+    "clash",
+    "clash-meta",
+    "flutter",
+    "hysteria",
+    "multi-platform"
+   ]
+  },
+  {
+   "full_name": "dbeaver/dbeaver",
+   "stars": 52411,
+   "pushed": "2026-11-12",
+   "lang": "Java",
+   "desc": "Free universal database tool and SQL client",
+   "archived": false,
+   "topics": [
+    "ai",
+    "database",
+    "databricks",
+    "db2",
+    "dbeaver"
+   ]
+  },
+  {
+   "full_name": "acmesh-official/acme.sh",
+   "stars": 47951,
+   "pushed": "2026-11-12",
+   "lang": "Shell",
+   "desc": "A pure Unix shell script ACME client for SSL / TLS certificate automation",
+   "archived": false,
+   "topics": [
+    "acme",
+    "acme-challenge",
+    "acme-protocol",
+    "acme-v2",
+    "ash"
+   ]
+  },
+  {
+   "full_name": "lysine-dev/okhttp",
+   "stars": 47112,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
+   "archived": false,
+   "topics": [
+    "android",
+    "graalvm",
+    "java",
+    "kotlin"
+   ]
+  },
+  {
+   "full_name": "zhaoxuya520/reverse-skill",
+   "stars": 44557,
+   "pushed": "2026-09-22",
+   "lang": "PowerShell",
+   "desc": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing ",
+   "archived": false,
+   "topics": []
+  },
+  {
+   "full_name": "lysine-dev/retrofit",
+   "stars": 43939,
+   "pushed": "2026-11-12",
+   "lang": "Java",
+   "desc": "A type-safe HTTP client for Android and the JVM",
+   "archived": false,
+   "topics": [
+    "android",
+    "java"
+   ]
+  },
+  {
+   "full_name": "chatboxai/chatbox",
+   "stars": 42312,
+   "pushed": "2026-11-12",
+   "lang": "TypeScript",
+   "desc": "Powerful AI Client",
+   "archived": false,
+   "topics": [
+    "assistant",
+    "chatbot",
+    "chatgpt",
+    "claude",
+    "claude-code"
+   ]
+  },
+  {
+   "full_name": "qbittorrent/qBittorrent",
+   "stars": 41548,
+   "pushed": "2026-11-11",
+   "lang": "C++",
+   "desc": "qBittorrent BitTorrent client",
+   "archived": false,
+   "topics": [
+    "bittorrent",
+    "bittorrent-client",
+    "c-plus-plus",
+    "crossplatform",
+    "torrent"
+   ]
+  },
+  {
+   "full_name": "styled-components/styled-components",
+   "stars": 41046,
+   "pushed": "2026-11-11",
+   "lang": "TypeScript",
+   "desc": "Fast, expressive styling for React. Server components, client components, streaming SSR, React Native—one API.",
+   "archived": false,
+   "topics": [
+    "css",
+    "css-in-js",
+    "react",
+    "reactnative",
+    "rsc"
+   ]
+  },
+  {
+   "full_name": "Kong/insomnia",
+   "stars": 40145,
+   "pushed": "2026-11-12",
+   "lang": "TypeScript",
+   "desc": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and ",
+   "archived": false,
+   "topics": [
+    "api",
+    "api-client",
+    "api-design",
+    "curl",
+    "electron-app"
+   ]
+  },
+  {
+   "full_name": "httpie/cli",
+   "stars": 38709,
+   "pushed": "2024-12-17",
+   "lang": "Python",
+   "desc": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions",
+   "archived": false,
+   "topics": [
+    "api",
+    "api-client",
+    "api-testing",
+    "cli",
+    "client"
+   ]
+  }
+ ],
+ "casttool": [],
+ "jellyfin": [
+  {
+   "full_name": "jellyfin/jellyfin-androidtv",
+   "stars": 4731,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "Android TV Client for Jellyfin",
+   "archived": false
+  },
+  {
+   "full_name": "damontecres/Wholphin",
+   "stars": 3316,
+   "pushed": "2026-11-11",
+   "lang": "Kotlin",
+   "desc": "An OSS Android TV client for Jellyfin",
+   "archived": false
+  },
+  {
+   "full_name": "Moonfin-Client/Moonfin-Core",
+   "stars": 1003,
+   "pushed": "2026-11-12",
+   "lang": "Dart",
+   "desc": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
+   "archived": false
+  },
+  {
+   "full_name": "Sam42a/DUNE",
+   "stars": 968,
+   "pushed": "2026-01-21",
+   "lang": "Kotlin",
+   "desc": "Dune is a Jellyfin Android tv Client ",
+   "archived": true
+  },
+  {
+   "full_name": "hritwikjohri/VoidTV-for-jellyfin",
+   "stars": 201,
+   "pushed": "2026-04-24",
+   "lang": "Kotlin",
+   "desc": "A native android client with Exo and MP",
+   "archived": false
+  }
+ ],
+ "kodi": [],
+ "launcher": [
+  {
+   "full_name": "pengchujin/aerial-tv",
+   "stars": 11410,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-mar",
+   "archived": false
+  },
+  {
+   "full_name": "JackyAndroid/AndroidTVLauncher",
+   "stars": 3146,
+   "pushed": "2022-11-14",
+   "lang": "Java",
+   "desc": "This is a leanback style tv launcher(minSdkVersion 17)",
+   "archived": false
+  },
+  {
+   "full_name": "lesnolie/Tigris",
+   "stars": 658,
+   "pushed": "2026-11-11",
+   "lang": "Kotlin",
+   "desc": "Tigris — tvOS 27 style launcher for Android TV: Liquid Glass dock, Top Shelf, glass Control Center, photo scre",
+   "archived": false
+  },
+  {
+   "full_name": "piermark/omarchytv",
+   "stars": 527,
+   "pushed": "2026-11-11",
+   "lang": "JavaScript",
+   "desc": "Omarchy-styled tiling launcher ecosystem for Android TV, Google TV, LG webOS, Android Mobile & Linux/macOS/Oma",
+   "archived": false
+  },
+  {
+   "full_name": "wingedpanther/cleanmytv",
+   "stars": 519,
+   "pushed": "2026-11-11",
+   "lang": "TypeScript",
+   "desc": "Remove ads and bloat from Android TV and Google TV. Free Mac and Windows app with an ad-free launcher you set ",
+   "archived": false
+  },
+  {
+   "full_name": "nielsvanvelzen/tv-launcher",
+   "stars": 499,
+   "pushed": "2026-11-11",
+   "lang": "Kotlin",
+   "desc": "Experimental Android launcher with a focus on big screens like televisions.",
+   "archived": false
+  },
+  {
+   "full_name": "leanbitlab-org/LtvLauncher",
+   "stars": 470,
+   "pushed": "2026-11-12",
+   "lang": "Dart",
+   "desc": "A minimal, open-source Android TV launcher featuring WiFi data usage widget, an inbuilt OLED friendly screensa",
+   "archived": false
+  },
+  {
+   "full_name": "techgenius1/tvOS-Launcher",
+   "stars": 435,
+   "pushed": "2026-11-09",
+   "lang": "Java",
+   "desc": "A fast, lightweight tvOS 26 & macOS–inspired launcher for Android TV with a Liquid Glass dock, rotating depth ",
+   "archived": false
+  },
+  {
+   "full_name": "aradhyas8/Plume_Launcher",
+   "stars": 365,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "🪶 A lightweight, ad-free launcher for Android TV and Google TV. 0.4 MB, no tracking, no ads. Downloader code: ",
+   "archived": false
+  },
+  {
+   "full_name": "ToomRamcharan/tv-vibehack",
+   "stars": 335,
+   "pushed": "2026-10-19",
+   "lang": "Java",
+   "desc": "Reverse-engineer any Android TV / Google TV: 100% fail-safe direct boot launcher, remote hotkey remapping, Rea",
+   "archived": false
+  }
+ ],
+ "smartube": [],
+ "atvfile": [
+  {
+   "full_name": "cirosantilli/china-dictatorship",
+   "stars": 3340,
+   "pushed": "2026-02-05",
+   "lang": "HTML",
+   "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造",
+   "archived": false
+  },
+  {
+   "full_name": "gege-circle/.github",
+   "stars": 2095,
+   "pushed": "2025-10-04",
+   "lang": null,
+   "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community p",
+   "archived": false
+  },
+  {
+   "full_name": "1hakr/AnExplorer",
+   "stars": 2056,
+   "pushed": "2026-06-02",
+   "lang": "Java",
+   "desc": "📁 Another Android Explorer ( File Manager ) is an All-in-One Open source file manager. AnExplorer File Manager",
+   "archived": false
+  },
+  {
+   "full_name": "man15h/tellyscope",
+   "stars": 1958,
+   "pushed": "2026-11-06",
+   "lang": "Kotlin",
+   "desc": "Debloat your Android TV, install apps, browse and transfer files on it, all from your phone. Just 3 MB, no tra",
+   "archived": false
+  },
+  {
+   "full_name": "cirosantilli/china-dictatroship-7",
+   "stars": 390,
+   "pushed": "2026-02-05",
+   "lang": "HTML",
+   "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中",
+   "archived": false
+  }
+ ],
+ "music": [
+  {
+   "full_name": "2dust/v2rayNG",
+   "stars": 65766,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "A V2Ray client for Android, support Xray core and v2fly core",
+   "archived": false
+  },
+  {
+   "full_name": "lysine-dev/okhttp",
+   "stars": 47112,
+   "pushed": "2026-11-12",
+   "lang": "Kotlin",
+   "desc": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
+   "archived": false
+  },
+  {
+   "full_name": "lysine-dev/retrofit",
+   "stars": 43939,
+   "pushed": "2026-11-12",
+   "lang": "Java",
+   "desc": "A type-safe HTTP client for Android and the JVM",
+   "archived": false
+  },
+  {
+   "full_name": "shadowsocks/shadowsocks-android",
+   "stars": 36837,
+   "pushed": "2026-08-09",
+   "lang": "Kotlin",
+   "desc": "A shadowsocks client for Android",
+   "archived": false
+  },
+  {
+   "full_name": "k2-fsa/sherpa-onnx",
+   "stars": 15905,
+   "pushed": "2026-11-12",
+   "lang": "C++",
+   "desc": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next",
+   "archived": false
+  },
+  {
+   "full_name": "electerm/electerm",
+   "stars": 15616,
+   "pushed": "2026-11-12",
+   "lang": "JavaScript",
+   "desc": "📻Free and open-sourced terminal/ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice client(Linux, Mac, Windows, Andro",
+   "archived": false
+  },
+  {
+   "full_name": "MetrolistGroup/Metrolist",
+   "stars": 14169,
+   "pushed": "2026-11-02",
+   "lang": "Kotlin",
+   "desc": "YouTube Music client for Android",
+   "archived": false
+  },
+  {
+   "full_name": "tinode/chat",
+   "stars": 13566,
+   "pushed": "2026-10-25",
+   "lang": "Go",
+   "desc": "Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command lin",
+   "archived": false
+  },
+  {
+   "full_name": "android-async-http/android-async-http",
+   "stars": 10563,
+   "pushed": "2023-04-17",
+   "lang": "Java",
+   "desc": "An asynchronous, callback-based Http client for Android built on top of Apache's HttpClient libraries.",
+   "archived": false
+  },
+  {
+   "full_name": "mobile-next/mobile-mcp",
+   "stars": 10527,
+   "pushed": "2026-11-11",
+   "lang": "TypeScript",
+   "desc": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devic",
+   "archived": false
+  }
+ ]
+}

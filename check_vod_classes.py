@@ -80,6 +80,13 @@ def check_site(site):
     name = site.get("name", "")
     if not api.startswith("http"):
         return {"key": site.get("key"), "name": name, "ok": False, "reason": "非http"}
+    # 局域网中转源（ethics_filter_proxy）：GitHub runner 访问不到，
+    # 其健康数据由本机 check_proxy_classes.py 实测写入 deploy/vod_check_proxy.json，
+    # 这里必须跳过，否则会被记成"分类接口失败"而在排序里被沉底
+    if api.startswith("http://192.168."):
+        return {"key": site.get("key"), "name": name, "ok": True, "lan_proxy": True,
+                "ms": 0, "class_total": 0, "good": [], "empty": [],
+                "reason": "局域网中转源，由 check_proxy_classes.py 单独体检"}
 
     t0 = time.time()
     head, err = get_json(api + "?ac=list")
@@ -93,9 +100,10 @@ def check_site(site):
         return {"key": site.get("key"), "name": name, "ok": False,
                 "reason": "无分类", "ms": int((time.time() - t0) * 1000)}
 
-    # 抽样：一级分类全查（通常 <10 个），二级最多查 6 个
+    # 全量检查：必须和 check_proxy_classes.py（中转源）口径一致，
+    # 只抽样前 10 个会让直接源"有效分类数"偏低，和走中转的源没法公平排序
     good, empty = [], []
-    for c in classes[:10]:
+    for c in classes:
         tid = c.get("type_id")
         tname = c.get("type_name", "")
         d, e = get_json("%s?ac=videolist&t=%s&pg=1" % (api, tid), tries=1)
@@ -131,7 +139,7 @@ def main():
         uniq.append(s)
 
     print("待检源: %d 个（type=1，按 api 去重）" % len(uniq))
-    with ThreadPoolExecutor(max_workers=12) as ex:
+    with ThreadPoolExecutor(max_workers=16) as ex:
         results = list(ex.map(check_site, uniq))
 
     ok = [r for r in results if r["ok"]]
