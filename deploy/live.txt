@@ -377,6 +377,7 @@ CCTV-Culture of Quality SD (1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u
 CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 Documentary Humanities Channel (1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
+Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Guangdong Satellite TV,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 High Channel TV (1080p),http://117.156.28.119/270000001111/1110000146/index.m3u8
 Hunan TV (2160p),http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
@@ -394,6 +395,7 @@ Sichuan Satellite TV (576p),http://39.134.115.163:8080/PLTV/88888910/224/3221225
 Tianjin TV (1080p),http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8
 VoA TV China (1080p),https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 Xi'an Silk Road Channel (404p) [Not 24/7],http://stream2.xiancity.cn/xatv5/playlist.m3u8
+Xiamen Star TV China,http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 Xinjiang TV 1,https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 Xinjiang TV 2,http://110.153.180.106:55555/out_3/index.m3u8
 Xinjiang TV 3,http://110.153.180.106:55555/out_2/index.m3u8
@@ -414,8 +416,6 @@ Chifeng Comprehensive News Chanel,http://play1-qk.nmtv.cn/live/1735546697341033.
 Chuxiong News Channel [Not 24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
 Chuzhou News Channel (1080p),http://live.cztv.cc:85/live/xwpd.m3u8
 Dongguan Comprehensive News Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
-Harbin Comprehensive News Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
-Hebi News Channel (480p) [Not 24/7],http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 LibreTV·港澳台海外,#genre#
 中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
@@ -549,6 +549,7 @@ A2 CNN (1080p),https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playl
 A24 (1080p),http://138.59.227.20:8000/play/a05u/index.m3u8
 A24 Paraguay (1080p),https://a24-live.argosworkspace.com/a24/index.m3u8
 A Haber (1080p),https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+A News (1080p),https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 A Para (1080p),https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 Aaj Ki Khabar (1080p),https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 Aaj News (576p),http://115.42.65.142:9981/stream/channelid/750987367
@@ -568,7 +569,6 @@ ABC News Live 7 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/154d2c2
 ABC News Live 8 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8
 ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8
 ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
-ABC News Live (720p),https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
 LibreTV·全球电影,#genre#
 00s Replay,https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
 4ever Cinema (1080p),http://stream.mcquack.net/258/index.m3u8
@@ -601,25 +601,25 @@ American Horrors (480p),http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
 Aneflix Live (720p),https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 Anmol Cinema 2 (576p),http://103.175.73.12:8080/live/257/257_0.m3u8
 Anmol Cinema (576p),http://103.175.73.12:8080/live/271/271_0.m3u8
-Armenia Premium (720p),http://stream.mcquack.net/123/index.m3u8
-Asianet Cinema (576p),https://b-tr1.planetcast.in/asianet/master.m3u8
-Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
-Aurora Media Films (720p),https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
-AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
-AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8
-AXN (Portugal) (1080p),http://188.115.15.121:8000/play/a02z
-AXN Black (Germany),http://46.244.99.71:8181/stream/35/index.m3u8
-AXN Black (United States),http://85.14.32.26:8800/udp/239.100.10.17:5000
-AXN Black (United States) Czech Republic,http://88.212.15.50/live/test_black/playlist.m3u8
-AXN Black (United States) Hungary (576p),http://141.94.193.53/axn_black/index.m3u8
-AXN Black (United States) Poland (576p),http://185.227.34.179:8080/axn-black/index.m3u8
-AXN Black (United States) Romania (576i),https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8
-AXN CEE,http://88.212.15.50/live/axn_hun/index.m3u8
-AXN CEE Bulgary,http://85.11.144.9:4222/AXN
-AXN CEE Czech Republic,http://88.212.15.50/live/test_axn/playlist.m3u8
-AXN CEE Romania,https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
-AXN CEE Romania HD (576i),https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
-AXN Crime,http://88.212.7.14/live/viasat_film/index.m3u8
+ANTENNA 2000s Movies,https://live.antenna-tv.com/2000s/index.m3u8
+ANTENNA Adventure,https://live.antenna-tv.com/priklyucheniya/index.m3u8
+ANTENNA Amoral,https://live.antenna-tv.com/amoral/index.m3u8
+ANTENNA China & Hong Kong,https://live.antenna-tv.com/kitay/index.m3u8
+ANTENNA Crime,https://live.antenna-tv.com/kriminal-film/index.m3u8
+ANTENNA Detective,https://live.antenna-tv.com/detektivy/index.m3u8
+ANTENNA Disaster Movies,https://live.antenna-tv.com/katastrofy/index.m3u8
+ANTENNA Epics & Legends,https://live.antenna-tv.com/epos/index.m3u8
+ANTENNA Fantasy,https://live.antenna-tv.com/fentezi/index.m3u8
+ANTENNA German Cinema,https://live.antenna-tv.com/nemeckoe/index.m3u8
+ANTENNA History Movies,https://live.antenna-tv.com/istoriya/index.m3u8
+ANTENNA Horror,https://live.antenna-tv.com/uzhasy/index.m3u8
+ANTENNA Korean Cinema,https://live.antenna-tv.com/koreyskoe/index.m3u8
+ANTENNA Mafia & Gangsters,https://live.antenna-tv.com/mafiya/index.m3u8
+ANTENNA Martial Arts,https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+ANTENNA Monsters & Zombies,https://live.antenna-tv.com/monstry/index.m3u8
+ANTENNA New Releases,https://live.antenna-tv.com/novinki/index.m3u8
+ANTENNA War,https://live.antenna-tv.com/voennye/index.m3u8
+ANTENNA Westerns,https://live.antenna-tv.com/vesterny/index.m3u8
 LibreTV·优质精选,#genre#
 Kanali 7 Ⓢ,https://fe.tring.al/delta/105/out/u/1200_1.m3u8
 A2 CNN Albania,https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
@@ -691,6 +691,25 @@ Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLT
 Phoenix InfoNews Channel (720p),http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
 RTHK TV 35 (1080p) [Geo-blocked],https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 LibreTV·全球IPTV,#genre#
+Armenia Premium (720p),http://stream.mcquack.net/123/index.m3u8
+Asianet Cinema (576p),https://b-tr1.planetcast.in/asianet/master.m3u8
+Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
+Aurora Media Films (720p),https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
+AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8
+AXN (Portugal) (1080p),http://188.115.15.121:8000/play/a02z
+AXN Black (Germany),http://46.244.99.71:8181/stream/35/index.m3u8
+AXN Black (United States),http://85.14.32.26:8800/udp/239.100.10.17:5000
+AXN Black (United States) Czech Republic,http://88.212.15.50/live/test_black/playlist.m3u8
+AXN Black (United States) Hungary (576p),http://141.94.193.53/axn_black/index.m3u8
+AXN Black (United States) Poland (576p),http://185.227.34.179:8080/axn-black/index.m3u8
+AXN Black (United States) Romania (576i),https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8
+AXN CEE,http://88.212.15.50/live/axn_hun/index.m3u8
+AXN CEE Bulgary,http://85.11.144.9:4222/AXN
+AXN CEE Czech Republic,http://88.212.15.50/live/test_axn/playlist.m3u8
+AXN CEE Romania,https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+AXN CEE Romania HD (576i),https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+AXN Crime,http://88.212.7.14/live/viasat_film/index.m3u8
 AXN Latin America (1080p),http://138.121.15.230:9002/AXN/index.m3u8
 AXN Latin America Andes (1080p),http://181.78.8.199:8000/play/a0cu/index.m3u8
 AXN Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
@@ -722,25 +741,6 @@ Canal Cine Dios,https://canal.mediaserver.com.co/live/cinedios.m3u8
 Canal+ Action Europe Austria,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 Canal+ Action Europe Czechia,http://46.149.191.219:9106/play/a01g
 Canal+ Action Europe Magyar,http://193.33.39.108:9016/play/a02n
-Canal+ Action Europe Slovakia (720p),http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
-CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8
-CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8
-CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
-CCTV-The First Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-Charge! (1080p),https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
-CHC Action (1080p),http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
-CINDIE TV (1080p),https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
-Cine34 [Geo-blocked],https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(b6)/index.m3u8
-Cine34 HD (1080p),https://live02-seg.msf.cdn.mediaset.net/live/ch-b6/b6-clr.isml/index.m3u8
-Cine 666 by Pluto TV,https://jmp2.uk/plu-6823648580b2665220d9e69a.m3u8
-Cine Action by Pluto TV,https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8
-Cine Adrenalina,https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
-Cine Amor,https://jmp2.uk/plu-5f5136317aedfb0007016f93.m3u8
-Cine by Pluto TV,https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
-Cine Catastrophe by Pluto TV,https://jmp2.uk/plu-65a69ef53af63d000825e0ee.m3u8
-Cine d'Asie by Pluto TV,https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8
-Cine Familiar (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/cinefamiliar.stream/playlist.m3u8
-Cine Friki (1080p),https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
 1HD Music Television (1080p),https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8
