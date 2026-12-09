@@ -425,12 +425,6 @@ TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 LIVE三立,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
-NOW新闻台,http://cdn.123.rr.kg/163189/now
-澳门莲花,http://cdn6.123.rr.kg/163189/amlh
-澳门综艺,http://cdn6.123.rr.kg/163189/amzy
-澳视卫星,http://cdn6.123.rr.kg/163189/as
-澳视澳门,http://cdn6.123.rr.kg/163189/asam
-澳门体育,http://cdn6.123.rr.kg/163189/amty
 纬来体育,https://hlsz.yjjcfw.com/live/vl.m3u8?expire=1786948372&sign=2e4a56b89fe644db147552011f972714
 TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 TVBPlus,https://cdn3.indevs.in/stream/tvb/tvbp/
@@ -467,6 +461,12 @@ Arirang,https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch
 RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 Newsy,https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index_8.m3u8
 Redbull,http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+HollyWire,https://bozztv.com/hwotta/playlist/HD3400/HD3400.m3u8
+MovieSphere,https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+Wild Earth,https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+Action Hollywood,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
+Mytime Movie,https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
+BBC Earth,https://aegis-cloudfront-1.tubi.video/bb1fc6ad-9948-42ea-aaf3-20acfcdeecac/playlist.m3u8
 LibreTV·全球体育,#genre#
 5Gold (1080p),https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8
 5Live (1080p),https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
@@ -701,12 +701,12 @@ AXN Black (United States),http://85.14.32.26:8800/udp/239.100.10.17:5000
 AXN Black (United States) Czech Republic,http://88.212.15.50/live/test_black/playlist.m3u8
 AXN Black (United States) Hungary (576p),http://141.94.193.53/axn_black/index.m3u8
 AXN Black (United States) Poland (576p),http://185.227.34.179:8080/axn-black/index.m3u8
-AXN Black (United States) Romania (576i),https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8
+AXN Black (United States) Romania (576i),http://92.83.151.161:8808/play/a053/index.m3u8
 AXN CEE,http://88.212.15.50/live/axn_hun/index.m3u8
 AXN CEE Bulgary,http://85.11.144.9:4222/AXN
 AXN CEE Czech Republic,http://88.212.15.50/live/test_axn/playlist.m3u8
 AXN CEE Romania,https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
-AXN CEE Romania HD (576i),https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8
+AXN CEE Romania HD (1080i),http://92.83.151.161:8808/play/a049/index.m3u8
 AXN Crime,http://88.212.7.14/live/viasat_film/index.m3u8
 AXN Latin America (1080p),http://138.121.15.230:9002/AXN/index.m3u8
 AXN Latin America Andes (1080p),http://181.78.8.199:8000/play/a0cu/index.m3u8
@@ -755,7 +755,6 @@ LibreTV·俄罗斯台,#genre#
 360° (576p) [Geo-blocked],https://streaming.thestream.cyou/live/7000.m3u8
 365 days TV (576p),https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 365 days TV (576p),https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
-.red (576p),http://5.188.159.128:8070/RED/index.m3u8
 .red HD (1080p),http://178.134.1.158:8081/red/index.m3u8
 Afontovo,https://stream.afontovo.ru/hd.m3u8
 AIST TV (576p),http://194.143.148.28:8080/Aist/index.m3u8
@@ -776,10 +775,8 @@ Bober (576p),https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv
 Bollywood HD (576p),http://176.118.197.101/Bollywood_HD/index.m3u8
 BRIDGE (576p),http://178.134.1.158:8081/BRIDGE/index.m3u8
 BRIDGE (576p),http://194.143.148.28:8080/RT_DOC/index.m3u8
-BRIDGE Classic (576p),http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
 BRIDGE Classic (576p),https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 BRIDGE Dance (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
-BRIDGE Hits (576p),http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 BRIDGE Jazz (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0a0390affe00013a80aa/720p.m3u8
 BRIDGE Rap (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed9990affe00013a80b1/720p.m3u8
 BRIDGE RNB (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6affedb990affe00013a80b2/720p.m3u8
@@ -792,3 +789,6 @@ Carousel (576p),http://31.148.5.241/kanal_8/index.m3u8
 Carousel (576p),http://88.212.15.50/live/test_karusel/playlist.m3u8
 Carousel (576p),http://flussonic.linkintel.ru/Karusel/index.m3u8
 Carousel (576p),https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+Carousel International (576p),https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
+Cartoon Classics,http://88.218.242.237:8001/Cartoon_Classics
+Channel 4 (1080p),https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
