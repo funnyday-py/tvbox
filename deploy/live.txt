@@ -592,7 +592,6 @@ Allo Cine (1080p),https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c19
 AMC Europe Bulgary,http://212.70.131.37:8000/play/a05k
 AMC Europe Czech Republic,http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 AMC Europe Hungary,http://88.212.7.14/live/amc_hun/index.m3u8
-AMC Europe Romania (576i),https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/amece/usergenrx3oq1kr.m3u8
 AMC Latin America (1080p),http://15.204.246.24:8080/AMCHD/index.m3u8
 AMC Latin America Brazil (720p),http://170.83.49.66:8083/AMCHD/index.m3u8
 AMC Thrillers (1080p),https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
@@ -620,6 +619,7 @@ ANTENNA New Releases,https://live.antenna-tv.com/novinki/index.m3u8
 ANTENNA War,https://live.antenna-tv.com/voennye/index.m3u8
 ANTENNA Westerns,https://live.antenna-tv.com/vesterny/index.m3u8
 Asianet Cinema (576p),https://b-tr1.planetcast.in/asianet/master.m3u8
+Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 LibreTV·优质精选,#genre#
 Kanali 7 Ⓢ,https://fe.tring.al/delta/105/out/u/1200_1.m3u8
 A2 CNN Albania,https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
@@ -691,7 +691,6 @@ Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLT
 Phoenix InfoNews Channel (720p),http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
 RTHK TV 35 (1080p) [Geo-blocked],https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 LibreTV·全球IPTV,#genre#
-Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 Aurora Media Films (720p),https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
 AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8
@@ -716,8 +715,8 @@ AXN Poland (1080p),http://92.114.85.87:8015/play/a00f/index.m3u8
 Az Cinema (1080p),http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 B4U Bhojpuri (1080p),https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
 B4U Bhojpuri Plus (1080p),https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
-B4U Kadak (1080p),https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8
-B4U Movies (1080p),https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8
+B4U Kadak (576p),https://cdn.pishow.tv/ott/live/227/master.m3u8
+B4U Movies (576p),http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass
 BET Cinema,https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 BET Comedy Movies,https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
 BET Visionaries,https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
@@ -726,7 +725,7 @@ BIZ Cinema (1080p),https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIe
 Bollygold (1080p),https://jmp2.uk/stvp-IN4000600Q
 Bollywood HD (1080p),http://185.121.1.163:8083/Bollywood/index.m3u8
 Bollywood HD Russia (576p),https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
-Bom Cine (576p),https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8
+Bom Cine (576p),https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 Boreal (720p) [Not 24/7],https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
 Box Hits (720p),http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 Bravo Farsi TV (360p),https://bravoohls.wns.live/hls/stream.m3u8
@@ -741,9 +740,9 @@ Canal+ Action Europe Magyar,http://193.33.39.108:9016/play/a02n
 Canal+ Action Europe Slovakia (720p),http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8
+CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
-1HD Music Television (1080p),https://stream8.cinerama.uz/1267/tracks-v1a1/mono.m3u8
 2x2 (576p),http://176.118.197.101/2x2/index.m3u8
 2x2 (576p),http://185.23.80.23:8080/2x2/index.m3u8
 2x2 (576p),http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
@@ -754,17 +753,14 @@ LibreTV·俄罗斯台,#genre#
 360°,https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 360° (576p) [Geo-blocked],https://streaming.thestream.cyou/live/7000.m3u8
 365 days TV (576p),https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
-365 days TV (576p),https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
 .red HD (1080p),http://178.134.1.158:8081/red/index.m3u8
 Afontovo,https://stream.afontovo.ru/hd.m3u8
 AIST TV (576p),http://194.143.148.28:8080/Aist/index.m3u8
 Amedia Hit (576p),http://flussonic.linkintel.ru/amedia-hit/index.m3u8
 Ani (576p),http://46.32.176.50/anitv/index.m3u8
 Ani (576p),http://flussonic.linkintel.ru/Ani/index.m3u8
-Arsenal (576p),https://stream8.cinerama.uz/1414/tracks-v1a1/mono.m3u8
 ART (576p),http://89.104.114.24:8080/art/index.m3u8
 ART (576p),http://185.23.80.23:8080/ART/index.m3u8
-Auto Plus (1080p),https://stream8.cinerama.uz/1036/tracks-v1a1/mono.m3u8
 Avto24 (576p),https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
 Baby Time (576p),http://178.134.1.158:8081/babytime/index.m3u8
 Baby Time (576p),https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
@@ -792,3 +788,7 @@ Carousel (576p),https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 Carousel International (576p),https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
 Cartoon Classics,http://88.218.242.237:8001/Cartoon_Classics
 Channel 4 (1080p),https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
+Channel 4 (576p),http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
+Channel 5 (576p),http://31.148.5.241/kanal_5/index.m3u8
+Channel 5 International (576i),https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
+Channel 5 International (576p),https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv
