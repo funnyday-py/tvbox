@@ -571,6 +571,7 @@ ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2
 ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
 LibreTV·全球电影,#genre#
 00s Replay,https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
+4Y,https://allinonereborn2.online/xc/index.php?id=293545
 24 Hour Free Movies (720p),https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 30A TV Classic Movies (720p),https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 70s Cinema,https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
@@ -592,6 +593,7 @@ Allo Cine (1080p),https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c19
 AMC Europe Bulgary,http://212.70.131.37:8000/play/a05k
 AMC Europe Czech Republic,http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 AMC Europe Hungary,http://88.212.7.14/live/amc_hun/index.m3u8
+AMC Europe Ukraine,https://allinonereborn2.online/xc/index.php?id=293286
 AMC Latin America (1080p),http://15.204.246.24:8080/AMCHD/index.m3u8
 AMC Latin America Brazil (720p),http://170.83.49.66:8083/AMCHD/index.m3u8
 AMC Thrillers (1080p),https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
@@ -618,8 +620,6 @@ ANTENNA Monsters & Zombies,https://live.antenna-tv.com/monstry/index.m3u8
 ANTENNA New Releases,https://live.antenna-tv.com/novinki/index.m3u8
 ANTENNA War,https://live.antenna-tv.com/voennye/index.m3u8
 ANTENNA Westerns,https://live.antenna-tv.com/vesterny/index.m3u8
-Asianet Cinema (576p),https://b-tr1.planetcast.in/asianet/master.m3u8
-Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 LibreTV·优质精选,#genre#
 Kanali 7 Ⓢ,https://fe.tring.al/delta/105/out/u/1200_1.m3u8
 A2 CNN Albania,https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
@@ -691,6 +691,8 @@ Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLT
 Phoenix InfoNews Channel (720p),http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
 RTHK TV 35 (1080p) [Geo-blocked],https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 LibreTV·全球IPTV,#genre#
+Asianet Cinema (576p),https://b-tr1.planetcast.in/asianet/master.m3u8
+Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 Aurora Media Films (720p),https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
 AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8
@@ -739,8 +741,6 @@ Canal+ Action Europe Czechia,http://46.149.191.219:9106/play/a01g
 Canal+ Action Europe Magyar,http://193.33.39.108:9016/play/a02n
 Canal+ Action Europe Slovakia (720p),http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8
-CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8
-CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
 2x2 (576p),http://176.118.197.101/2x2/index.m3u8
