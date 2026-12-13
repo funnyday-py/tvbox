@@ -504,6 +504,7 @@ Bahrain Sports 2 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngr
 Band Sports (1080p),https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
 beIN Sports 1 France (720p),http://92.118.39.47:8081/bein1fr/index.m3u8
 beIN Sports 1 Turk (1080p),https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F300113394ceebba66c8ad
+beIN Sports (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 beIN Sports English 1 (576p),http://27.124.71.27/beIN_Sports_1/index.m3u8
 beIN Sports English 2 (576p),http://27.124.71.27/beIN_Sports_2/index.m3u8
 beIN Sports English 3 (576p),http://27.124.71.27/beIN_Sports_3/index.m3u8
@@ -517,7 +518,6 @@ Belarus-5 Internet (1080p) [Not 24/7],https://edge59.dc.beltelecom.by/ngtrk/smil
 Bellator MMA,https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 Bicolor+ (720p),https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
 Bicolor+ Premium 2 (720p),https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8
-Bicolor+ Premium 3 (720p),https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 LibreTV·全球新闻,#genre#
 2GB (1080p),https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
 3AW (1080p),https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
@@ -525,7 +525,7 @@ LibreTV·全球新闻,#genre#
 4TV News (576p),https://cdn.pishow.tv/ott/live/1007/master.m3u8
 6PR (1080p),https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8
 6 TV Telugu (576p),https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
-7 Info,https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
+7 Info (1080p),https://stream.7info.net/live/7info/index.m3u8
 7 News (720p),https://sscsott.com/7news/live/index.m3u8
 9 Plus News (1080p),https://stream.ottlive.co.in/9plusnews/index.m3u8
 10 TV (720p),https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
@@ -536,12 +536,12 @@ LibreTV·全球新闻,#genre#
 24KZ (576p),https://fs.uplink.kz/24KZ/mono.m3u8?token=onlinetv
 24 News (576p),https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
 24 News HD,https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
-24 TV (720p),https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+24 TV (1080p),https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 30A Lionel Nation,https://30a-tv.com/ln.m3u8
 92 News HD (720p),http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
 99TV (720p),https://cdn.pishow.tv/ott/live/1211/master.m3u8
 101tv Malaga (720p) [Geo-blocked],https://liveingesta318.cdnmedia.tv/101televisionlive/smil:malagaott.smil/playlist.m3u8
-360 (720p) [Not 24/7],https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+360 (1080p),https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 360° News (1080p),https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8
 365 News,https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
 :24 (1080p),http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
@@ -571,7 +571,6 @@ ABC News Live 9 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/4122fc2
 ABC News Live 10 (1080p),https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8
 LibreTV·全球电影,#genre#
 00s Replay,https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
-4Y,https://allinonereborn2.online/xc/index.php?id=293545
 24 Hour Free Movies (720p),https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 30A TV Classic Movies (720p),https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 70s Cinema,https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
@@ -593,7 +592,6 @@ Allo Cine (1080p),https://d1yl6bf4hrzbr0.cloudfront.net/v1/master/3722c60a815c19
 AMC Europe Bulgary,http://212.70.131.37:8000/play/a05k
 AMC Europe Czech Republic,http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 AMC Europe Hungary,http://88.212.7.14/live/amc_hun/index.m3u8
-AMC Europe Ukraine,https://allinonereborn2.online/xc/index.php?id=293286
 AMC Latin America (1080p),http://15.204.246.24:8080/AMCHD/index.m3u8
 AMC Latin America Brazil (720p),http://170.83.49.66:8083/AMCHD/index.m3u8
 AMC Thrillers (1080p),https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
@@ -620,6 +618,8 @@ ANTENNA Monsters & Zombies,https://live.antenna-tv.com/monstry/index.m3u8
 ANTENNA New Releases,https://live.antenna-tv.com/novinki/index.m3u8
 ANTENNA War,https://live.antenna-tv.com/voennye/index.m3u8
 ANTENNA Westerns,https://live.antenna-tv.com/vesterny/index.m3u8
+Asianet Cinema (576p),https://b-tr1.planetcast.in/asianet/master.m3u8
+Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 LibreTV·优质精选,#genre#
 Kanali 7 Ⓢ,https://fe.tring.al/delta/105/out/u/1200_1.m3u8
 A2 CNN Albania,https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
@@ -691,8 +691,6 @@ Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLT
 Phoenix InfoNews Channel (720p),http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
 RTHK TV 35 (1080p) [Geo-blocked],https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 LibreTV·全球IPTV,#genre#
-Asianet Cinema (576p),https://b-tr1.planetcast.in/asianet/master.m3u8
-Asianet Movies (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 Aurora Media Films (720p),https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
 AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8
@@ -716,9 +714,9 @@ AXN Movies (720p),http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 AXN Poland (1080p),http://92.114.85.87:8015/play/a00f/index.m3u8
 Az Cinema (1080p),http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 B4U Bhojpuri (1080p),https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
-B4U Bhojpuri Plus (1080p),https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
+B4U Bhojpuri Plus (576p) [Geo-blocked],https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 B4U Kadak (576p),https://cdn.pishow.tv/ott/live/227/master.m3u8
-B4U Movies (576p),http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass
+B4U Movies (576p),https://cdn.pishow.tv/ott/live/419/master.m3u8
 BET Cinema,https://jmp2.uk/plu-58af4c093a41ca9d4ecabe96.m3u8
 BET Comedy Movies,https://jmp2.uk/plu-68c32d88f56983aba40052bd.m3u8
 BET Visionaries,https://jmp2.uk/plu-663946c1b18d700008d9c168.m3u8
@@ -738,9 +736,11 @@ Cafe Film,https://cafefhls.wns.live/hls/stream.m3u8
 Canal Cine Dios,https://canal.mediaserver.com.co/live/cinedios.m3u8
 Canal+ Action Europe Austria,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 Canal+ Action Europe Czechia,http://46.149.191.219:9106/play/a01g
-Canal+ Action Europe Magyar,http://193.33.39.108:9016/play/a02n
 Canal+ Action Europe Slovakia (720p),http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8
+CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8
+CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+CCTV-The First Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
 2x2 (576p),http://176.118.197.101/2x2/index.m3u8
