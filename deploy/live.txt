@@ -494,6 +494,7 @@ Alkass Six (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m
 Alkass Ten (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
 Alkass Three (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
 Alkass Two (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
+America Sports (1080p),http://200.50.155.180:8010/play/a0h0d/index.m3u8
 American Ninja Warrior (1080p),https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 AntenaPlay Events (576p) [Not 24/7],https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
 AntenaSport,https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
@@ -517,7 +518,6 @@ Band Sports (1080p),https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
 beIN Sports 1 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 beIN Sports 1 France (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
 beIN Sports 2 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-beIN Sports 2 France,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 LibreTV·全球新闻,#genre#
 2GB (1080p),https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
 3AW (1080p),https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
