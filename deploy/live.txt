@@ -489,6 +489,7 @@ Alkass Nine (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.
 Alkass One (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
 Alkass Seven (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 Alkass SHOOF 2 (720p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+Alkass SHOOF 3 (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
 Alkass SHOOF (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
 Alkass Six (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
 Alkass Ten (1080p),http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
@@ -517,7 +518,6 @@ Bahrain Sports 2 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngr
 Band Sports (1080p),https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
 beIN Sports 1 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
 beIN Sports 1 France (1080p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
-beIN Sports 2 (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 LibreTV·全球新闻,#genre#
 2GB (1080p),https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8
 3AW (1080p),https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8
@@ -691,6 +691,7 @@ Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLT
 Phoenix InfoNews Channel (720p),http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8
 RTHK TV 35 (1080p) [Geo-blocked],https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
 LibreTV·全球IPTV,#genre#
+Atrescine (1080i),http://138.59.177.78:9999/play/a0fv/index.m3u8
 Aurora Media Films (720p),https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
 AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8
@@ -740,7 +741,6 @@ Cafe Film,https://cafefhls.wns.live/hls/stream.m3u8
 Canal Cine Dios,https://canal.mediaserver.com.co/live/cinedios.m3u8
 Canal+ Action Europe Austria,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3856042964fb24f530c4bc
 Canal+ Action Europe Czechia,http://46.149.191.219:9106/play/a01g
-Canal+ Action Europe Slovakia (720p),http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
 2x2 (576p),http://176.118.197.101/2x2/index.m3u8
