@@ -716,7 +716,7 @@ AXN Latin America South,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A2
 AXN Movies (720p),http://50.7.120.34:8080/AXN_BLACK/index.m3u8
 Az Cinema (1080p),http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 B4U Bhojpuri (1080p),https://cdnb4u.wiseplayout.com/B4U_Bhojpuri/master.m3u8
-B4U Bhojpuri Plus (576p) [Geo-blocked],https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
+B4U Bhojpuri + (576p) [Geo-blocked],https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 B4U Kadak (576p),https://cdn.pishow.tv/ott/live/227/master.m3u8
 B4U Movies (576p),https://cdn.pishow.tv/ott/live/419/master.m3u8
 beIN Movies 1 Premiere (720p),http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8
