@@ -52,7 +52,7 @@ python gen_status.py              # 刷新本页看板
 <!-- TVBOX-STATUS:START -->
 ## 源健康看板
 
-> 🤖 每天由 GitHub Actions 自动检测并更新本节（北京时间 2026-12-06 18:39）
+> 🤖 每天由 GitHub Actions 自动检测并更新本节（北京时间 2026-12-20 17:23）
 
 | 指标 | 数值 |
 |---|---|

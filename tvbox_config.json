@@ -1,15 +1,6 @@
 {
  "sites": [
   {
-   "key": "New5327",
-   "name": "创享影视",
-   "type": 1,
-   "api": "http://ys.cxkjg.cn/api/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1
-  },
-  {
    "key": "天涯采集",
    "name": "影视 • 天涯",
    "type": 1,
@@ -116,6 +107,15 @@
    "name": "火狐采集",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "FeiFan",
+   "name": "非凡资源",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1
