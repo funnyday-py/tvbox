@@ -554,7 +554,7 @@ Aaj Ki Khabar (1080p),https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 Aaj News (576p),http://115.42.65.142:9981/stream/channelid/750987367
 Aaj Tak (720p),https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8
 Aaj Tak HD (1080p),https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
-Abante TV (1080p),https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
+Abante News TV (1080p),https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
 Abb Takk (576p),http://115.42.65.142:9981/stream/channelid/852828604
 ABC News (Australia) (720p),https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 ABC News (India) (1080p),https://stream.ottlive.co.in/abcnews/index.m3u8
@@ -760,16 +760,31 @@ LibreTV·俄罗斯台,#genre#
 360°,https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 360° (576p) [Geo-blocked],https://streaming.thestream.cyou/live/7000.m3u8
 .red HD (1080p),http://178.134.1.158:8081/red/index.m3u8
+A1 (576p),http://58.147.140.106:8000/play/a0ji/index.m3u8
+A2 (576p),http://58.147.140.106:8000/play/a0jj/index.m3u8
 Afontovo,https://stream.afontovo.ru/hd.m3u8
 AIST TV (576p),http://194.143.148.28:8080/Aist/index.m3u8
 Ani (576p),http://46.32.176.50/anitv/index.m3u8
+ANTENNA 70s Movies,https://live.antenna-tv.com/70s/index.m3u8
+ANTENNA 80s Movies,https://live.antenna-tv.com/80s/index.m3u8
+ANTENNA Action Comedy,https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+ANTENNA Anime,https://live.antenna-tv.com/anime/index.m3u8
+ANTENNA Cartoons,https://live.antenna-tv.com/multfilmy/index.m3u8
+ANTENNA Comedy,https://live.antenna-tv.com/komedii/index.m3u8
+ANTENNA Family,https://live.antenna-tv.com/dlya-semi/index.m3u8
+ANTENNA Hollywood Classics,https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+ANTENNA Horror Comedy,https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+ANTENNA Kids,https://live.antenna-tv.com/detskoe/index.m3u8
+ANTENNA Noir,https://live.antenna-tv.com/noir/index.m3u8
 ART (576p),http://89.104.114.24:8080/art/index.m3u8
 ART (576p),http://185.23.80.23:8080/ART/index.m3u8
+Avto24 (576p),http://185.121.1.163:8083/Avto24/index.m3u8
 Baby Time (576p),http://178.134.1.158:8081/babytime/index.m3u8
 Baby Time (576p),https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
 Balabol (1080p),https://cdn-dvr.ntv.ru/Balabol/index.m3u8
 Bober (576p),http://88.212.15.50/live/test_bober/playlist.m3u8
 Bollywood HD (576p),http://176.118.197.101/Bollywood_HD/index.m3u8
+BRIDGE (576p),http://58.147.140.106:8000/play/a0hw/index.m3u8
 BRIDGE (576p),http://178.134.1.158:8081/BRIDGE/index.m3u8
 BRIDGE (576p),http://194.143.148.28:8080/RT_DOC/index.m3u8
 BRIDGE Dance (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff09f290affe00013a80a9/720p.m3u8
@@ -780,22 +795,7 @@ BRIDGE Rock (576p),http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 BRIDGE Soul (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6affed7590affe00013a80b0/720p.m3u8
 BRIDGE Symphony (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
 BRIDGE Vostok (720p) [Geo-blocked],https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff1b6881d78600017e02c5/720p.m3u8
+Carousel (1080p),https://stream.russian-tv.com/stream?channel=karusel
 Carousel (720p),http://185.37.150.46/Karusel/index.m3u8
 Carousel (576p),http://88.212.15.50/live/test_karusel/playlist.m3u8
 Carousel (576p),https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
-Cartoon Classics,http://88.218.242.237:8001/Cartoon_Classics
-Channel 4 (1080p),https://river-3-370.rtbcdn.ru/stream/genetta-316.m9.rutube.ru/60Ro5OWl7WWOswbVMQlqFw/1795975765/c6f66b644424c117f41e48062719ceed/576p_stream.m3u8
-Channel 4 (576p),http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
-Channel 5 International (576i),https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
-Channel 8 (576p),http://45.11.139.43:8555/8kanal/index.m3u8
-Channel 8 (576p),http://tshift-1.telecoma.tv/8channel/index.m3u8
-Channel 8 (576p),http://v4.proofix.ru/okino-tv/index.m3u8
-Channel 8 (576p),https://v4.proofix.ru/8tv-russia/index.m3u8
-Channel 8 International (576p) [Geo-blocked],http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8
-Channel 8 Novosibirsk (480i),https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
-Channel 10 (576i),https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-Channel 12 (576p) [Geo-blocked],https://streaming.thestream.cyou/live/7004.m3u8
-Channel One (576p),http://45.153.24.78/1TV/index.m3u8
-Channel One (576p),http://178.217.49.7/1/index.m3u8
-Channel One Europa (480p),https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
-Channel One HD (720p),https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
