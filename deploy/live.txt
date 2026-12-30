@@ -531,7 +531,6 @@ Canal Sur Noticias,https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playl
 4TV News (576p),https://cdn.pishow.tv/ott/live/1007/master.m3u8
 6 TV Telugu (576p),https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 7 Info (1080p),https://stream.7info.net/live/7info/index.m3u8
-7 News (720p),https://sscsott.com/7news/live/index.m3u8
 9 Plus News (1080p),https://stream.ottlive.co.in/9plusnews/index.m3u8
 10 TV (720p),https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
 13 Siam Thai (1080p),https://live.x2.co.th/live/13livetv-th.m3u8
@@ -556,6 +555,7 @@ A Haber (1080p),https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3
 A News (1080p),https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 A Para (1080p),https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 Aaj Ki Khabar (1080p),https://stream.ottlive.co.in/aajkikhabar/index.m3u8
+Aaj News (480p),https://live.msnetworks.net/aaj-news/master.m3u8
 Aaj Tak (720p),https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8
 Aaj Tak HD (1080p),https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8
 Abante News TV (1080p),https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8
@@ -705,11 +705,8 @@ AVI Rewind (1080p),http://45.70.201.81:8000/play/a010/index.m3u8
 AXN (Brazil) (720p),http://170.83.16.50/AXN/index.m3u8
 AXN (Portugal) (1080p),http://188.115.15.121:8000/play/a02z
 AXN Black (Germany),http://46.244.99.71:8181/stream/35/index.m3u8
-AXN Black (United States),http://85.14.32.26:8800/udp/239.100.10.17:5000
 AXN Black (United States) Czech Republic,http://88.212.15.50/live/test_black/playlist.m3u8
-AXN Black (United States) Hungary (576p),http://141.94.193.53/axn_black/index.m3u8
 AXN Black (United States) Poland (576p),http://185.227.34.179:8080/axn-black/index.m3u8
-AXN Black (United States) Romania (576i),http://92.83.151.161:8808/play/a053/index.m3u8
 AXN CEE,http://88.212.15.50/live/axn_hun/index.m3u8
 AXN CEE Bulgary,http://85.11.144.9:4222/AXN
 AXN CEE Czech Republic,http://88.212.15.50/live/test_axn/playlist.m3u8
@@ -748,6 +745,9 @@ CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8
 CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 CCTV-The First Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
 Celestial Classic Movies,http://70.39.201.210/gatt?id=gat%3A%3Acccm
+Charge! (1080p),https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
+CHC Action (1080p),http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+Christmas Magic (720p),https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
 2x2 (576p),http://176.118.197.101/2x2/index.m3u8
