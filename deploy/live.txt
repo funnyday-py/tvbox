@@ -374,6 +374,7 @@ Bingtuan Satellite TV (540p) [Not 24/7],http://112.25.48.68/live/program/live/bt
 Bread TV (720p),https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 CCTV-8K HD (1080p),http://192.151.150.154/live/cctv8k.m3u8
 CCTV-Culture of Quality SD (1080p),http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+Chaozhou Comprehensive Channel,http://27.41.251.17:1080/hls/503/index.m3u8
 CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 Documentary Humanities Channel (1080p),http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
@@ -415,7 +416,6 @@ Chifeng Comprehensive News Chanel,http://play1-qk.nmtv.cn/live/1735546697341033.
 Chuxiong News Channel [Not 24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
 Chuzhou News Channel (1080p),http://live.cztv.cc:85/live/xwpd.m3u8
 Dongguan Comprehensive News Channel,http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
-Harbin Comprehensive News Channel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 LibreTV·港澳台海外,#genre#
 TVBS-Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 TVBS新闻,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
@@ -692,6 +692,7 @@ Hong Kong International Business Channel (1080p) [Geo-blocked],https://hoytv-liv
 HOY 76,http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 HOY 77,http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 HOY TV (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
+Pearl,http://27.41.251.17:1080/hls/568/index.m3u8
 Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
 HOY 78,http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 HOY Infotainment (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
@@ -739,15 +740,15 @@ bTV Cinema,http://213.91.179.28:8000/play/a04i
 bTV Lady,http://213.91.179.28:8000/play/a05i
 Cafe Film,https://cafefhls.wns.live/hls/stream.m3u8
 Canal Cine Dios,https://canal.mediaserver.com.co/live/cinedios.m3u8
+Canal+ Action Europe Czechia,http://176.65.153.99:3001/play/a017/index.m3u8
 Canal+ Action Europe Slovakia (720p),http://151.80.18.177:86/Canal+_Family_HD/index.m3u8
+Canal+ Cesko,http://176.65.153.99:3001/play/a01p/index.m3u8
+Canal+ Classics,http://176.65.153.99:3002/play/a01u/index.m3u8
+Canal+ Drama Czechia,http://176.65.153.99:3002/play/a00v/index.m3u8
 CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8
 CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 CCTV-The First Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
-Celestial Classic Movies,http://70.39.201.210/gatt?id=gat%3A%3Acccm
-Charge! (1080p),https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
-CHC Action (1080p),http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
-Christmas Magic (720p),https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03.m3u8
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
 2x2 (576p),http://176.118.197.101/2x2/index.m3u8
