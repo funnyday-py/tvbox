@@ -502,7 +502,7 @@ Awapa Sports TV (1080p) [Not 24/7],https://mgv-awapa.akamaized.net/hls/live/2104
 Azteca Deportes Network (720p),http://38.194.226.190:8000/play/a02r/index.m3u8
 Bahrain Sports 1 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 Bahrain Sports 2 (720p) [Not 24/7],https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
-Band Sports (1080p),https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8
+Band Sports (720p),http://170.83.16.50/BAND_SPORTS/index.m3u8
 beIN Sports 2 France,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 beIN Sports English 2,https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 beIN SPORTS XTRA (1080p),https://bein-xtra-bein.amagi.tv/playlist.m3u8
@@ -733,7 +733,6 @@ Bollywood HD (1080p),http://185.121.1.163:8083/Bollywood/index.m3u8
 Bollywood HD Russia (576p),https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 Bom Cine (576p),https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 Boreal (720p) [Not 24/7],https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8
-Box Hits (720p),http://antm.dynu.net:14285/rtp/232.84.1.10:8034
 Bravo Farsi TV (360p),https://bravoohls.wns.live/hls/stream.m3u8
 bTV Action,http://213.91.179.28:8000/play/a04n
 bTV Cinema,http://213.91.179.28:8000/play/a04i
@@ -749,6 +748,7 @@ CCTV-6 [Geo-blocked],https://live.eac-news.com/CCTV/streams/cctv6.m3u8
 CCTV-6 HD (1080p),http://69.30.245.50/live/cctv6.m3u8
 CCTV-Storm Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
 CCTV-The First Theater (1080p),http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+Celestial Classic Movies,http://70.39.201.210/gatt?id=gat%3A%3Acccm
 LibreTV·俄罗斯台,#genre#
 1HD Music Television (1080p),http://176.118.197.101/1HD/index.m3u8
 2x2 (576p),http://176.118.197.101/2x2/index.m3u8
